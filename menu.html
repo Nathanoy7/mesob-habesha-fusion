@@ -739,7 +739,7 @@
                 </h2>
             </div>
 
-            <!-- Featured Card: Traditional Bunna & Chai inside Mesob -->
+            <!-- Featured Card: Traditional Bunna (Ethiopian Coffee) -->
             <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
                 <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
                     <img alt="Mesob Habesha Fusion Coffee Ceremony and Popcorn Basket" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="Screenshot_20261112_210807_Maps.jpg">
@@ -747,16 +747,16 @@
                 <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <div class="flex justify-between items-baseline gap-2">
-                            <h3 class="font-headline-md text-2xl text-secondary">Traditional Bunna &amp; Ethiopian Chai Tea</h3>
-                            <span class="text-secondary font-semibold text-xl">From $3.00</span>
+                            <h3 class="font-headline-md text-2xl text-secondary">Traditional Bunna (Ethiopian Coffee)</h3>
+                            <span class="text-secondary font-semibold text-xl">From $4.00</span>
                         </div>
                         <p class="text-on-surface/90 leading-relaxed">
-                            Enjoy our aromatic spiced <strong>Ethiopian Chai Tea ($3.00)</strong> or ask your server when dining in to experience our traditional tableside <strong>Bunna Coffee Ceremony</strong> — freshly roasted green coffee beans brewed in a black clay <em>jebena</em>, poured into porcelain <em>sini</em> cups alongside our signature woven <em>mesob</em> basket of warm popcorn.
+                            Freshly roasted Ethiopian green coffee beans brewed in a traditional black clay <em>jebena</em> — rich, aromatic, and bold. Order a freshly poured single cup (<strong>$4.00</strong>) for pickup, or share a full <strong>Jebena Coffee Ceremony ($15.00)</strong> poured into porcelain <em>sini</em> cups alongside warm popcorn.
                         </p>
                     </div>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-primary-container text-on-primary-container">Cultural Highlight</span>
-                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Ask When Booking</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Freshly Roasted</span>
                     </div>
                 </div>
             </div>
@@ -1265,10 +1265,23 @@
             },
             "Homemade Tiramisu Cake": { price: 6.00, groups: [] },
             "Cheesecake": { price: 6.00, groups: [] },
-            "Traditional Bunna & Ethiopian Chai Tea": {
-                price: 3.00,
-                displayName: "Ethiopian Chai Tea",
-                groups: []
+            "Traditional Bunna (Ethiopian Coffee)": {
+                price: 4.00,
+                groups: [
+                    {
+                        label: 'Coffee Size / Service (Required)',
+                        name: 'bunna_size',
+                        options: [
+                            { label: 'Single Cup of Traditional Bunna ($4.00)', price: 4.00 },
+                            { label: 'Full Jebena Ceremony — Serves 3–4 ($15.00)', price: 15.00 }
+                        ]
+                    },
+                    {
+                        label: 'Sweetness Preference',
+                        name: 'sweetness',
+                        options: ['Black (Traditional / No Sugar)', 'Light Sugar', 'Regular Sugar']
+                    }
+                ]
             },
             "Ethiopian Chai Tea": { price: 3.00, groups: [] },
             "Perrier Water": { price: 4.00, groups: [] },
@@ -1324,9 +1337,7 @@
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'pickup-add-btn mt-4 w-full sm:w-auto bg-secondary/15 hover:bg-secondary text-secondary hover:text-on-secondary border border-secondary/40 px-4 py-2.5 rounded-xl font-label-md text-xs uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-1.5 active:scale-95';
-                const label = title === 'Traditional Bunna & Ethiopian Chai Tea'
-                    ? '+ Add Ethiopian Chai ($3.00)'
-                    : (cfg.groups && cfg.groups.length ? '+ Select Options • Add for Pickup' : '+ Add for Pickup');
+                const label = cfg.groups && cfg.groups.length ? '+ Select Options • Add for Pickup' : '+ Add for Pickup';
                 btn.innerHTML = `<span class="material-symbols-outlined text-base">add_shopping_cart</span><span>${label}</span>`;
                 btn.addEventListener('click', () => handleDishClick(title));
                 cardBody.appendChild(btn);
@@ -1383,7 +1394,6 @@
             document.getElementById('cust-dish-price').textContent = `$${cfg.price.toFixed(2)} CAD`;
             document.getElementById('cust-qty-val').textContent = '1';
             document.getElementById('cust-item-note').value = '';
-            updateCustSubmitLabel();
 
             const container = document.getElementById('cust-options-container');
             container.innerHTML = '';
@@ -1399,27 +1409,46 @@
                 const grid = document.createElement('div');
                 grid.className = 'grid grid-cols-1 gap-2';
                 grp.options.forEach((opt, oIdx) => {
+                    const optLabelText = typeof opt === 'string' ? opt : opt.label;
+                    const optPrice = (typeof opt === 'object' && typeof opt.price === 'number') ? String(opt.price) : '';
                     const optLabel = document.createElement('label');
                     optLabel.className = 'flex items-center gap-3 p-3 rounded-xl bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer text-sm text-on-surface';
                     optLabel.innerHTML = `
-                        <input type="radio" name="grp_${gIdx}" value="${opt}" ${oIdx === 0 ? 'checked' : ''} class="text-secondary focus:ring-secondary">
-                        <span>${opt}</span>
+                        <input type="radio" name="grp_${gIdx}" value="${optLabelText}" data-price="${optPrice}" ${oIdx === 0 ? 'checked' : ''} class="text-secondary focus:ring-secondary">
+                        <span>${optLabelText}</span>
                     `;
+                    optLabel.querySelector('input').addEventListener('change', updateCustSubmitLabel);
                     grid.appendChild(optLabel);
                 });
                 block.appendChild(grid);
                 container.appendChild(block);
             });
 
+            updateCustSubmitLabel();
+
             const modal = document.getElementById('customize-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
 
+        function getActiveDishUnitPrice(cfg) {
+            let unitPrice = cfg.price;
+            (cfg.groups || []).forEach((_, gIdx) => {
+                const checked = document.querySelector(`input[name="grp_${gIdx}"]:checked`);
+                if (checked && checked.dataset.price !== '') {
+                    const p = Number(checked.dataset.price);
+                    if (!Number.isNaN(p)) unitPrice = p;
+                }
+            });
+            return unitPrice;
+        }
+
         function updateCustSubmitLabel() {
             const cfg = MENU_CATALOG[activeDishKey];
             if (!cfg) return;
-            const total = (cfg.price * activeQty).toFixed(2);
+            const unitPrice = getActiveDishUnitPrice(cfg);
+            const total = (unitPrice * activeQty).toFixed(2);
+            document.getElementById('cust-dish-price').textContent = `$${unitPrice.toFixed(2)} CAD`;
             document.getElementById('cust-submit-label').textContent = `Add to Pickup Order • $${total}`;
         }
 
@@ -1459,7 +1488,7 @@
             const note = document.getElementById('cust-item-note').value.trim();
             addItemToBag({
                 name: cfg.displayName || activeDishKey,
-                price: cfg.price,
+                price: getActiveDishUnitPrice(cfg),
                 qty: activeQty,
                 modifiers,
                 note
@@ -1774,7 +1803,11 @@
             if (!cfg) return;
 
             const defaultModifiers = (cfg.groups || [])
-                .map(grp => (grp.options && grp.options.length ? grp.options[0] : null))
+                .map(grp => {
+                    if (!grp.options || !grp.options.length) return null;
+                    const first = grp.options[0];
+                    return typeof first === 'string' ? first : first.label;
+                })
                 .filter(Boolean);
 
             addItemToBag({
