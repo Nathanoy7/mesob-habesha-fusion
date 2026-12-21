@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Mesob Habesha Fusion | Mobile QR Preview &amp; Tableside QR Cards</title>
+    <link rel="icon" type="image/png" href="mesob_official_logo.png">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #181210;
+            color: #ede0dc;
+            font-family: 'Outfit', sans-serif;
+        }
+        h1, h2, h3, .font-heading {
+            font-family: 'Marcellus', serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8 md:p-12">
+    <div class="max-w-5xl mx-auto space-y-10">
+        <!-- Top Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#58423c]/30 pb-6">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="mesob_official_logo.png" alt="Mesob Habesha Fusion Logo" class="h-14 w-14 rounded-full object-contain">
+                <div>
+                    <h1 class="font-heading text-2xl sm:text-3xl text-[#f4be55] uppercase tracking-wider">Mesob Habesha Fusion</h1>
+                    <p class="text-xs uppercase tracking-widest text-[#dfc0b7]/80">Mobile Device Preview &amp; Tableside QR Codes</p>
+                </div>
+            </a>
+            <div class="flex gap-3">
+                <a href="index.html" class="px-4 py-2 rounded-xl bg-[#251e1c] border border-[#58423c]/40 text-xs uppercase tracking-wider font-semibold hover:border-[#f4be55] transition-all">Landing Page</a>
+                <a href="menu.html" class="px-4 py-2 rounded-xl bg-[#f4be55] text-[#412d00] text-xs uppercase tracking-wider font-bold hover:brightness-110 transition-all">Menu Page</a>
+            </div>
+        </div>
+
+        <!-- Instructions & Custom Host Input -->
+        <div class="bg-[#251e1c] border border-[#58423c]/30 rounded-2xl p-5 sm:p-6 space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <div class="text-xs uppercase tracking-widest text-[#f4be55] font-bold">Scan with Your Phone Camera</div>
+                    <p class="text-sm text-[#ede0dc]/80">
+                        Scan with any phone over Wi-Fi or cellular data using the live site URL (<code id="detected-ip-code" class="text-[#f4be55] font-mono bg-[#181210] px-2 py-0.5 rounded">https://mesob-habesha-fusion.netlify.app</code>).
+                    </p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <label for="base-url-input" class="text-xs uppercase tracking-wider text-[#dfc0b7] whitespace-nowrap">Base URL:</label>
+                    <input id="base-url-input" type="text" value="https://mesob-habesha-fusion.netlify.app" class="bg-[#181210] border border-[#58423c]/50 rounded-xl px-3 py-2 text-sm text-[#f4be55] font-mono w-80 focus:border-[#f4be55] outline-none">
+                </div>
+            </div>
+        </div>
+
+        <!-- Two QR Cards: Home & Menu -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Card 1: Landing Page QR -->
+            <div class="bg-[#251e1c] border border-[#f4be55]/30 rounded-2xl p-6 sm:p-8 flex flex-col items-center text-center space-y-5 shadow-2xl">
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#f4be55]/15 text-[#f4be55] border border-[#f4be55]/30">
+                    Mobile Landing Page
+                </span>
+                <h2 class="font-heading text-2xl text-[#ede0dc]">Homepage &amp; Table Booking</h2>
+                <div id="qr-home" class="w-56 h-56 bg-white p-4 rounded-2xl shadow-lg flex items-center justify-center"></div>
+                <a id="link-home" href="/" target="_blank" class="font-mono text-xs text-[#f4be55] hover:underline break-all">
+                    https://mesob-habesha-fusion.netlify.app/
+                </a>
+                <p class="text-xs text-[#dfc0b7]/75 max-w-xs">
+                    Scan to test the mobile hero video, About section, Reviews, and functional Table Reservation form on your phone.
+                </p>
+            </div>
+
+            <!-- Card 2: Digital Menu & Square Pickup QR -->
+            <div class="bg-[#251e1c] border border-[#ea6944]/40 rounded-2xl p-6 sm:p-8 flex flex-col items-center text-center space-y-5 shadow-2xl">
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#ea6944] text-[#541100]">
+                    Tableside QR &amp; Square Pickup
+                </span>
+                <h2 class="font-heading text-2xl text-[#ede0dc]">The Mesob Menu &amp; Direct Pickup</h2>
+                <div id="qr-menu" class="w-56 h-56 bg-white p-4 rounded-2xl shadow-lg flex items-center justify-center"></div>
+                <a id="link-menu" href="/menu.html" target="_blank" class="font-mono text-xs text-[#f4be55] hover:underline break-all">
+                    https://mesob-habesha-fusion.netlify.app/menu.html
+                </a>
+                <p class="text-xs text-[#dfc0b7]/75 max-w-xs">
+                    Scan to browse all 8 menu categories, customize dishes, and test the Direct Pickup Bag &amp; Square Checkout drawer on mobile.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const DEFAULT_BASE = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+            ? window.location.origin
+            : 'https://mesob-habesha-fusion.netlify.app';
+        function createQRMatrix(text) {
+            const bytes = new TextEncoder().encode(text);
+            const VERSIONS = [
+                null,
+                { total: 26, ec: 7 },
+                { total: 44, ec: 10 },
+                { total: 70, ec: 15 },
+                { total: 100, ec: 20 },
+                { total: 134, ec: 26 },
+                { total: 172, ec: 36 }
+            ];
+            let ver = 1;
+            while (ver < VERSIONS.length - 1) {
+                if (bytes.length <= VERSIONS[ver].total - VERSIONS[ver].ec - 2) break;
+                ver++;
+            }
+            const vInfo = VERSIONS[ver];
+            const dataCap = vInfo.total - vInfo.ec;
+
+            const bits = [];
+            const pushBits = (val, len) => {
+                for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+            };
+            pushBits(0b0100, 4);
+            pushBits(bytes.length, 8);
+            for (const b of bytes) pushBits(b, 8);
+            pushBits(0, Math.min(4, dataCap * 8 - bits.length));
+            while (bits.length % 8 !== 0) bits.push(0);
+
+            const codewords = [];
+            for (let i = 0; i < bits.length; i += 8) {
+                let b = 0;
+                for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+                codewords.push(b);
+            }
+            const PADS = [0xec, 0x11];
+            let p = 0;
+            while (codewords.length < dataCap) codewords.push(PADS[p++ % 2]);
+
+            const EXP = new Uint8Array(512);
+            const LOG = new Uint8Array(256);
+            let x = 1;
+            for (let i = 0; i < 255; i++) {
+                EXP[i] = x;
+                LOG[x] = i;
+                x <<= 1;
+                if (x & 0x100) x ^= 0x11d;
+            }
+            for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+            const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : EXP[LOG[a] + LOG[b]]);
+
+            let gen = [1];
+            for (let i = 0; i < vInfo.ec; i++) {
+                const next = new Array(gen.length + 1).fill(0);
+                const factor = EXP[i];
+                for (let j = 0; j < gen.length; j++) {
+                    next[j] ^= gen[j];
+                    next[j + 1] ^= gfMul(gen[j], factor);
+                }
+                gen = next;
+            }
+
+            const msg = [...codewords, ...new Array(vInfo.ec).fill(0)];
+            for (let i = 0; i < codewords.length; i++) {
+                const coef = msg[i];
+                if (coef !== 0) {
+                    for (let j = 0; j < gen.length; j++) msg[i + j] ^= gfMul(gen[j], coef);
+                }
+            }
+            const allWords = [...codewords, ...msg.slice(codewords.length)];
+
+            const size = 17 + ver * 4;
+            const mat = Array.from({ length: size }, () => new Array(size).fill(0));
+            const isFunc = Array.from({ length: size }, () => new Array(size).fill(false));
+
+            const placeFinder = (r, c) => {
+                for (let dy = -1; dy <= 7; dy++) {
+                    for (let dx = -1; dx <= 7; dx++) {
+                        const rr = r + dy, cc = c + dx;
+                        if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+                        const inOuter = dy >= 0 && dy <= 6 && dx >= 0 && dx <= 6 && (dy === 0 || dy === 6 || dx === 0 || dx === 6);
+                        const inInner = dy >= 2 && dy <= 4 && dx >= 2 && dx <= 4;
+                        mat[rr][cc] = (inOuter || inInner) ? 1 : 0;
+                        isFunc[rr][cc] = true;
+                    }
+                }
+            };
+            placeFinder(0, 0);
+            placeFinder(0, size - 7);
+            placeFinder(size - 7, 0);
+
+            if (ver >= 2) {
+                const ac = size - 7;
+                for (let dy = -2; dy <= 2; dy++) {
+                    for (let dx = -2; dx <= 2; dx++) {
+                        mat[ac + dy][ac + dx] = (Math.abs(dy) === 2 || Math.abs(dx) === 2 || (dy === 0 && dx === 0)) ? 1 : 0;
+                        isFunc[ac + dy][ac + dx] = true;
+                    }
+                }
+            }
+
+            for (let i = 8; i < size - 8; i++) {
+                mat[6][i] = i % 2 === 0 ? 1 : 0; isFunc[6][i] = true;
+                mat[i][6] = i % 2 === 0 ? 1 : 0; isFunc[i][6] = true;
+            }
+
+            mat[size - 8][8] = 1;
+            isFunc[size - 8][8] = true;
+            for (let i = 0; i < 9; i++) { isFunc[8][i] = true; isFunc[i][8] = true; }
+            for (let i = 0; i < 8; i++) { isFunc[8][size - 1 - i] = true; isFunc[size - 1 - i][8] = true; }
+
+            const allBits = [];
+            for (const w of allWords) {
+                for (let i = 7; i >= 0; i--) allBits.push((w >> i) & 1);
+            }
+            let bitIdx = 0, upward = true;
+            for (let right = size - 1; right >= 1; right -= 2) {
+                if (right === 6) right = 5;
+                for (let vert = 0; vert < size; vert++) {
+                    const r = upward ? size - 1 - vert : vert;
+                    for (let j = 0; j < 2; j++) {
+                        const c = right - j;
+                        if (!isFunc[r][c]) {
+                            let b = bitIdx < allBits.length ? allBits[bitIdx++] : 0;
+                            if ((r + c) % 2 === 0) b ^= 1;
+                            mat[r][c] = b;
+                        }
+                    }
+                }
+                upward = !upward;
+            }
+
+            const fmt = 0x77c4;
+            const bit = (k) => (fmt >> k) & 1;
+            const tlCols = [0, 1, 2, 3, 4, 5, 7, 8];
+            for (let i = 0; i < 8; i++) mat[8][tlCols[i]] = bit(14 - i);
+            const tlRows = [7, 5, 4, 3, 2, 1, 0];
+            for (let i = 0; i < 7; i++) mat[tlRows[i]][8] = bit(6 - i);
+            for (let i = 0; i < 7; i++) mat[size - 1 - i][8] = bit(14 - i);
+            for (let i = 0; i < 8; i++) mat[8][size - 8 + i] = bit(7 - i);
+
+            return mat;
+        }
+
+        function renderQRToElement(el, text) {
+            const mat = createQRMatrix(text);
+            const n = mat.length;
+            let path = '';
+            for (let r = 0; r < n; r++) {
+                for (let c = 0; c < n; c++) {
+                    if (mat[r][c]) path += `M${c},${r}h1v1h-1z`;
+                }
+            }
+            el.innerHTML = `<svg viewBox="-4 -4 ${n + 8} ${n + 8}" class="w-full h-full" shape-rendering="crispEdges"><rect x="-4" y="-4" width="${n + 8}" height="${n + 8}" fill="#ffffff"/><path d="${path}" fill="#000000"/></svg>`;
+        }
+
+        const baseInput = document.getElementById('base-url-input');
+        const detectedIpCode = document.getElementById('detected-ip-code');
+        const qrHomeEl = document.getElementById('qr-home');
+        const qrMenuEl = document.getElementById('qr-menu');
+        const linkHome = document.getElementById('link-home');
+        const linkMenu = document.getElementById('link-menu');
+
+        baseInput.value = DEFAULT_BASE;
+
+        function renderQRs() {
+            const base = (baseInput.value.trim() || DEFAULT_BASE).replace(/\/+$/, '');
+            const homeUrl = base + '/';
+            const menuUrl = base + '/menu.html';
+
+            if (detectedIpCode) detectedIpCode.textContent = base;
+
+            renderQRToElement(qrHomeEl, homeUrl);
+            renderQRToElement(qrMenuEl, menuUrl);
+
+            linkHome.href = homeUrl;
+            linkHome.textContent = homeUrl;
+            linkMenu.href = menuUrl;
+            linkMenu.textContent = menuUrl;
+        }
+
+        baseInput.addEventListener('input', renderQRs);
+        renderQRs();
+    </script>
+</body>
+</html>

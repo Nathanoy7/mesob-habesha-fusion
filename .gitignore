@@ -1,0 +1,26 @@
+# Netlify & build output
+.netlify/
+dist/
+node_modules/
+
+# Local environment & runtime data
+.env
+.env.*
+square.config.json
+orders.json
+reservations.json
+
+# Duplicate large video (byte-identical to hero_video.mp4) & duplicate filename
+hero_video.mov
+Baby special.avif
+
+# One-off local asset-fetch / scraping helper scripts
+check_bypass.js
+download_all_menu_images.js
+download_photos.js
+download_skip.js
+dump.bat
+dump_bypass.bat
+fetch_google.js
+parse_dom.js
+parse_skip.js

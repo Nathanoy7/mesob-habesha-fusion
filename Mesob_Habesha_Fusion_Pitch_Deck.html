@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesob Habesha Fusion | Studio Desta Pitch Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0D0D0D;
+      color: #F3F4F6;
+      font-family: 'Inter', sans-serif;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .deck-container {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .slide {
+      display: none;
+      width: 100%;
+      height: 100%;
+      max-height: 720px;
+      background: #161311;
+      border: 1px solid #2A2421;
+      border-radius: 16px;
+      padding: 3.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      flex-direction: column;
+      justify-content: space-between;
+      animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide.active {
+      display: flex;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .tag {
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #F4BE55;
+      background: rgba(244, 190, 85, 0.1);
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      border: 1px solid rgba(244, 190, 85, 0.25);
+      margin-bottom: 1rem;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      color: #FFFFFF;
+    }
+    h1 {
+      font-size: 3.5rem;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+    h2 {
+      font-size: 2.75rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    p.lead {
+      font-size: 1.25rem;
+      color: #9CA3AF;
+      line-height: 1.6;
+    }
+    .accent-red {
+      color: #DC2626;
+    }
+    .accent-gold {
+      color: #F4BE55;
+    }
+    
+    /* Cover Slide Specific */
+    .cover-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      height: 100%;
+    }
+    .hero-img-box {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #332B25;
+      position: relative;
+    }
+    .hero-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+    .card {
+      background: #1E1A17;
+      border: 1px solid #2E2722;
+      border-radius: 12px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .card h3 {
+      font-size: 1.5rem;
+      color: #F4BE55;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #D1D5DB;
+      line-height: 1.5;
+    }
+    .stat-number {
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: #DC2626;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 1rem;
+      border-bottom: 1px solid #2E2722;
+    }
+    th {
+      color: #F4BE55;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    td {
+      color: #E5E7EB;
+      font-size: 1rem;
+    }
+
+    /* Footer & Nav Bar */
+    footer {
+      height: 70px;
+      background: #110F0E;
+      border-top: 1px solid #221D1A;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 3rem;
+    }
+    .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 1px;
+      color: #F4BE55;
+    }
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .slide-counter {
+      font-size: 0.9rem;
+      color: #9CA3AF;
+      font-weight: 600;
+    }
+    .btn-nav {
+      background: #26201C;
+      border: 1px solid #3D332D;
+      color: #F3F4F6;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+    .btn-nav:hover {
+      background: #DC2626;
+      border-color: #DC2626;
+    }
+
+    /* Teaser & Media */
+    .teaser-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .teaser-img {
+      width: 100%;
+      height: 340px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid #382F2A;
+    }
+
+    /* CTA Slide */
+    .pricing-card {
+      background: #1E1A17;
+      border: 2px solid #F4BE55;
+      border-radius: 16px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pricing-card.starter {
+      border: 1px solid #332B25;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="deck-container">
+    
+    <!-- SLIDE 1: COVER -->
+    <div class="slide active" id="slide-1">
+      <div class="cover-layout">
+        <div>
+          <span class="tag">Studio Desta Pitch Presentation</span>
+          <h1>Mesob Habesha Fusion</h1>
+          <p class="lead" style="margin-top: 1rem; margin-bottom: 2rem;">
+            <strong class="accent-gold">Your Revenue Is Walking Out The Door.</strong><br>
+            Capturing High-Intent Diners with Visual Dish Storytelling & Tableside QR Experience.
+          </p>
+          <p style="font-size: 0.9rem; color: #6B7280;">Prepared for: Management Team | October 2026</p>
+        </div>
+        <div class="hero-img-box">
+          <img src="mesob_special_kitfo.jpg" alt="Mesob Special Kitfo">
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: THE PROBLEM -->
+    <div class="slide" id="slide-2">
+      <div>
+        <span class="tag">01. The Problem</span>
+        <h2>Why High-Intent Diners Are Hesitating</h2>
+        <p class="lead">Text-only menus on delivery apps and a missing direct visual storefront create ordering friction.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="stat-number">01</div>
+          <h3>Menu Hesitation</h3>
+          <p>Diners unfamiliar with Habesha culinary terms (<em>Kitfo, Beyaynetu, Shiro</em>) hesitate when looking at plain text lists on delivery apps.</p>
+        </div>
+        <div class="card">
+          <div class="stat-number">02</div>
+          <h3>Aggregator Dependence</h3>
+          <p>High delivery app commissions (15%–30%) eat away profit margins because guests lack a central, brand-owned online portal.</p>
+        </div>
+        <div class="card">
+          <div class="stat-number">03</div>
+          <h3>Tableside Friction</h3>
+          <p>Waitstaff spend excessive time explaining traditional dishes during peak hours, creating service bottlenecks.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: THE NUMBERS DON'T LIE -->
+    <div class="slide" id="slide-3">
+      <div>
+        <span class="tag">02. Revenue Impact</span>
+        <h2>The Numbers Don't Lie (Edmonton Market)</h2>
+        <p class="lead">Quantifying the lost local search traffic and commission drain in dollars and cents.</p>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Metric / Signal</th>
+            <th>Current Benchmark</th>
+            <th>Projected 12-Month Impact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Edmonton Search Volume</strong></td>
+            <td>~2,800 monthly searches for <em>Ethiopian restaurant Edmonton</em></td>
+            <td>Capture top 15% organic search intent</td>
+          </tr>
+          <tr>
+            <td><strong>Estimated Lost Direct Orders</strong></td>
+            <td>140 – 200 orders/month lost to confusion or rivals</td>
+            <td>Recover +$38,000 CAD in revenue</td>
+          </tr>
+          <tr>
+            <td><strong>Delivery Commission Drain</strong></td>
+            <td>15% – 30% per order on DoorDash / Skip / UberEats</td>
+            <td>Funnel customers seamlessly with zero-fee direct CTAs</td>
+          </tr>
+          <tr>
+            <td><strong>Tableside Order Velocity</strong></td>
+            <td>Text menu explanation delays</td>
+            <td>+25% faster table turn rates with QR Visual Menus</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SLIDE 4: COMPETITOR BENCHMARKING -->
+    <div class="slide" id="slide-4">
+      <div>
+        <span class="tag">03. Market Intelligence</span>
+        <h2>What Edmonton Competitors Are Doing Right</h2>
+        <p class="lead">Analyzing top rivals to capture market share in downtown Edmonton.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Awash Ethiopian</h3>
+          <p><strong>Winning Tactic:</strong> Displays local food awards prominently on homepage to instantly build credibility.</p>
+          <p style="color: #F4BE55; margin-top: 0.5rem; font-size: 0.85rem;">★ Takeaway: Highlight reviews & freshness badges.</p>
+        </div>
+        <div class="card">
+          <h3>Lalibela Restaurant</h3>
+          <p><strong>Winning Tactic:</strong> Leverages traditional coffee ceremony storytelling and authentic plattered injera imagery.</p>
+          <p style="color: #F4BE55; margin-top: 0.5rem; font-size: 0.85rem;">★ Takeaway: Elevate the sensory dining experience.</p>
+        </div>
+        <div class="card">
+          <h3>Bete Africa</h3>
+          <p><strong>Winning Tactic:</strong> Promotes group lounge dining and private party bookings above the fold.</p>
+          <p style="color: #F4BE55; margin-top: 0.5rem; font-size: 0.85rem;">★ Takeaway: Add direct Gebeta group booking CTAs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: THE STUDIO DESTA SOLUTION -->
+    <div class="slide" id="slide-5">
+      <div>
+        <span class="tag">04. The Solution</span>
+        <h2>The Studio Desta Growth Engine</h2>
+        <p class="lead">A dual-action strategy designed for both online capture and in-house dining excellence.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="border-top: 3px solid #F4BE55;">
+          <h3 style="color: #F4BE55;">1. Visual Storytelling</h3>
+          <p>High-fidelity imagery for every dish, ingredient breakdowns, and clear dietary badges (Gluten-Free Teff, 100% Vegan).</p>
+        </div>
+        <div class="card" style="border-top: 3px solid #DC2626;">
+          <h3 style="color: #DC2626;">2. Tableside QR Cards</h3>
+          <p>Print-ready acrylic QR stands for indoor & patio tables so guests scan & visually explore menus right from their seats.</p>
+        </div>
+        <div class="card" style="border-top: 3px solid #F4BE55;">
+          <h3 style="color: #F4BE55;">3. Delivery App Funnel</h3>
+          <p>Directs online delivery orders seamlessly into existing DoorDash, Uber Eats, and SkipTheDishes links with zero friction.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: THE VISUAL TEASER -->
+    <div class="slide" id="slide-6">
+      <div>
+        <span class="tag">05. Visual Teaser</span>
+        <h2>This Is What Your New Experience Looks Like</h2>
+        <p class="lead">Crafted with rich heritage imagery, smooth mobile responsiveness, and clear action hooks.</p>
+      </div>
+      <div class="teaser-container">
+        <div>
+          <img src="atikilt_beyaynetu.jpg" alt="Beyaynetu Vegan Feast" class="teaser-img">
+          <p style="font-size: 0.85rem; color: #9CA3AF; margin-top: 0.5rem; text-align: center;">Vibrant Dish Storytelling & Dietary Badges</p>
+        </div>
+        <div>
+          <img src="tableside_qr_experience.jpg" alt="Tableside QR Stand" class="teaser-img">
+          <p style="font-size: 0.85rem; color: #9CA3AF; margin-top: 0.5rem; text-align: center;">Branded Tableside QR Code Experience</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: INVESTMENT & NEXT STEPS -->
+    <div class="slide" id="slide-7">
+      <div>
+        <span class="tag">06. Proposal & Action</span>
+        <h2>Investment Options & Next Steps</h2>
+        <p class="lead">Fast-track rollout in 7-14 business days.</p>
+      </div>
+      <div class="grid-2">
+        <div class="pricing-card">
+          <div>
+            <span class="tag" style="background: rgba(244, 190, 85, 0.2);">RECOMMENDED</span>
+            <h3 style="font-size: 1.8rem; margin: 0.5rem 0;">Full Storefront & QR Package</h3>
+            <div style="font-size: 2.5rem; font-weight: 700; color: #F4BE55; font-family: 'Cormorant Garamond', serif;">$1,200 <span style="font-size: 1rem; color: #9CA3AF;">CAD</span></div>
+            <ul style="margin-top: 1rem; font-size: 0.9rem; color: #D1D5DB; line-height: 1.8; list-style-position: inside;">
+              <li>Custom Responsive Brand Homepage</li>
+              <li>Interactive Visual Menu & App Funnel</li>
+              <li>Print-Ready Tableside QR Cards</li>
+              <li>Zero-Commission Direct Table Booking Engine</li>
+              <li>Local Edmonton SEO Package</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pricing-card starter">
+          <div>
+            <span class="tag" style="background: rgba(156, 163, 175, 0.2); color: #9CA3AF; border-color: #4B5563;">STARTER</span>
+            <h3 style="font-size: 1.8rem; margin: 0.5rem 0;">Tableside QR Visual Menu</h3>
+            <div style="font-size: 2.5rem; font-weight: 700; color: #E5E7EB; font-family: 'Cormorant Garamond', serif;">$600 <span style="font-size: 1rem; color: #9CA3AF;">CAD</span></div>
+            <ul style="margin-top: 1rem; font-size: 0.9rem; color: #D1D5DB; line-height: 1.8; list-style-position: inside;">
+              <li>Standalone Mobile Visual Menu Page</li>
+              <li>Tableside Print-Ready QR Cards</li>
+              <li>Direct Delivery App Link Integration</li>
+              <li>Upgradable to Full Package anytime</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER CONTROLS -->
+  <footer>
+    <div class="brand-logo">STUDIO DESTA</div>
+    <div class="nav-controls">
+      <button class="btn-nav" id="btn-prev" onclick="changeSlide(-1)">← Prev</button>
+      <span class="slide-counter" id="counter">1 / 7</span>
+      <button class="btn-nav" id="btn-next" onclick="changeSlide(1)">Next →</button>
+    </div>
+  </footer>
+
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 7;
+
+    function showSlide(index) {
+      if (index < 1) index = 1;
+      if (index > totalSlides) index = totalSlides;
+      currentSlide = index;
+
+      document.querySelectorAll('.slide').forEach((s, i) => {
+        s.classList.toggle('active', i === currentSlide - 1);
+      });
+
+      document.getElementById('counter').innerText = `${currentSlide} / ${totalSlides}`;
+      document.getElementById('btn-prev').style.opacity = currentSlide === 1 ? '0.5' : '1';
+      document.getElementById('btn-next').style.opacity = currentSlide === totalSlides ? '0.5' : '1';
+    }
+
+    function changeSlide(direction) {
+      showSlide(currentSlide + direction);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'Space') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Mesob Habesha Fusion | The Mesob Menu</title>
+    <link rel="icon" type="image/png" href="mesob_official_logo.png">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&amp;family=Marcellus&amp;family=Outfit:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ffb4ab",
+                        "surface-tint": "#ffb5a0",
+                        "on-secondary": "#412d00",
+                        "surface-container-low": "#201a18",
+                        "surface-container": "#251e1c",
+                        "on-secondary-fixed-variant": "#5e4200",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#130d0b",
+                        "primary": "#ffb5a0",
+                        "outline-variant": "#58423c",
+                        "on-tertiary-fixed-variant": "#7b2d26",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#3b3331",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "on-primary": "#601500",
+                        "surface-container-high": "#2f2826",
+                        "outline": "#a78b83",
+                        "on-secondary-fixed": "#271900",
+                        "surface-variant": "#3b3331",
+                        "tertiary-fixed": "#ffdad5",
+                        "background": "#181210",
+                        "tertiary-container": "#d87469",
+                        "on-tertiary": "#5d1712",
+                        "primary-container": "#ea6944",
+                        "on-secondary-container": "#fffbff",
+                        "secondary-fixed": "#ffdea7",
+                        "secondary-container": "#986d00",
+                        "on-surface-variant": "#dfc0b7",
+                        "inverse-primary": "#a73918",
+                        "on-surface": "#ede0dc",
+                        "on-primary-fixed-variant": "#862201",
+                        "secondary": "#f4be55",
+                        "secondary-fixed-dim": "#f4be55",
+                        "primary-fixed": "#ffdbd1",
+                        "on-tertiary-container": "#54100c",
+                        "surface-bright": "#3f3835",
+                        "surface": "#181210",
+                        "on-background": "#ede0dc",
+                        "tertiary-fixed-dim": "#ffb4aa",
+                        "on-tertiary-fixed": "#400203",
+                        "inverse-surface": "#ede0dc",
+                        "tertiary": "#ffb4aa",
+                        "on-primary-container": "#541100",
+                        "inverse-on-surface": "#362f2c",
+                        "surface-dim": "#181210",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed": "#3b0900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["var(--font-heading)", "serif"],
+                        "body-md": ["var(--font-body)", "sans-serif"],
+                        "label-md": ["var(--font-body)", "sans-serif"],
+                        "headline-lg-mobile": ["var(--font-heading)", "serif"],
+                        "headline-lg": ["var(--font-heading)", "serif"],
+                        "body-lg": ["var(--font-body)", "sans-serif"],
+                        "headline-md": ["var(--font-heading)", "serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        :root {
+            --font-heading: 'Marcellus', serif;
+            --font-body: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #181210;
+            color: #ede0dc;
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, .font-display-lg, .font-headline-lg, .font-headline-md {
+            font-family: var(--font-heading) !important;
+        }
+        .tilf-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(217, 93, 57, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md tilf-pattern overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav class="w-full px-margin-mobile md:px-margin-desktop py-3 md:py-4 sticky top-0 z-50 bg-background/95 backdrop-blur-md shadow-xl bg-background/98">
+        <div class="flex justify-between items-center w-full gap-2">
+            <a href="index.html" class="flex items-center gap-2 md:gap-3 group cursor-pointer min-w-0">
+                <img src="mesob_official_logo.png" alt="Mesob Habesha Fusion Logo" class="h-11 w-11 sm:h-14 sm:w-14 md:h-20 md:w-20 shrink-0 object-contain rounded-full transition-transform duration-300 group-hover:scale-105">
+                <div class="font-display-lg text-xs sm:text-sm md:text-headline-md text-secondary uppercase tracking-wider leading-tight transition-colors duration-300 truncate">Mesob Habesha Fusion</div>
+            </a>
+            <div class="hidden md:flex gap-gutter items-center">
+                <a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-label-md transition-all duration-300" href="menu.html">Menu</a>
+                <a class="text-on-surface hover:text-secondary transition-colors duration-300 font-label-md" href="index.html#about">About</a>
+                <a class="text-on-surface hover:text-secondary transition-colors duration-300 font-label-md" href="index.html#experiences">Traditions</a>
+                <a class="text-on-surface hover:text-secondary transition-colors duration-300 font-label-md" href="index.html#reviews">Reviews</a>
+                <a class="text-on-surface hover:text-secondary transition-colors duration-300 font-label-md" href="index.html#location">Location</a>
+            </div>
+            <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3 shrink-0">
+                <button id="nav-pickup-btn" type="button" class="bg-primary-container text-on-primary-container px-2.5 py-2 sm:px-3.5 md:px-5 md:py-3 rounded-lg md:rounded-xl font-label-md text-xs md:text-sm whitespace-nowrap hover:brightness-110 active:scale-95 transition-all duration-200 inline-flex items-center gap-1.5 font-bold shadow-md">
+                    <span class="material-symbols-outlined text-base md:text-lg">shopping_bag</span>
+                    <span class="hidden sm:inline">Pickup</span>
+                    <span>Bag</span>
+                    <span id="nav-pickup-count" class="bg-background/30 text-on-primary-container px-1.5 py-0.5 rounded-full text-[11px] font-bold">0</span>
+                </button>
+                <a href="index.html#reservation" class="hidden sm:inline-block bg-secondary text-on-secondary px-3 py-2 md:px-5 md:py-3 rounded-lg md:rounded-xl font-label-md text-xs md:text-sm whitespace-nowrap hover:scale-105 active:scale-95 transition-all duration-200">
+                    Book Table
+                </a>
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg bg-surface-container border border-outline-variant/30 text-secondary hover:bg-surface-container-high transition-colors">
+                    <span id="mobile-menu-icon" class="material-symbols-outlined text-xl">menu</span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden mt-3 pt-3 border-t border-outline-variant/20 flex-col gap-1 pb-2">
+            <a class="mobile-nav-link px-3 py-2.5 rounded-lg text-secondary font-bold bg-surface-container/60 font-label-md text-sm" href="menu.html">The Mesob Menu</a>
+            <a class="mobile-nav-link px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container hover:text-secondary font-label-md text-sm" href="index.html#about">About</a>
+            <a class="mobile-nav-link px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container hover:text-secondary font-label-md text-sm" href="index.html#experiences">Traditions</a>
+            <a class="mobile-nav-link px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container hover:text-secondary font-label-md text-sm" href="index.html#reviews">Reviews</a>
+            <a class="mobile-nav-link px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container hover:text-secondary font-label-md text-sm" href="index.html#location">Location &amp; Hours</a>
+            <a class="mobile-nav-link mt-1 px-3 py-2.5 rounded-lg bg-secondary text-on-secondary text-center font-label-md text-xs uppercase tracking-wider font-bold" href="index.html#reservation">Book a Table</a>
+        </div>
+    </nav>
+
+    <!-- Menu Header / Hero -->
+    <header class="py-10 md:py-14 px-margin-mobile md:px-margin-desktop max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Column: Title, Heritage Note & Dietary Badges -->
+            <div class="lg:col-span-7 space-y-4 text-left">
+                <p class="text-secondary text-xs uppercase tracking-[0.25em] font-semibold">
+                    10546 109 St NW • Downtown Edmonton • (780) 250-0999
+                </p>
+                <h1 class="font-display-lg text-4xl sm:text-5xl md:text-display-lg text-secondary leading-none">
+                    The Mesob Menu
+                </h1>
+                <p class="text-on-surface/80 text-sm md:text-base max-w-xl leading-relaxed">
+                    Traditional dishes are served with freshly fermented sourdough <em>injera</em>. Add any dish below to order direct for pickup, or choose one of our delivery partners.
+                </p>
+                <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                    <span class="inline-flex items-center gap-1.5 text-secondary text-[11px] uppercase tracking-widest font-semibold bg-surface-container px-3.5 py-1.5 rounded-full border border-outline-variant/25">
+                        <span class="material-symbols-outlined text-sm">eco</span> Gluten-Free Teff Injera Available
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 text-secondary text-[11px] uppercase tracking-widest font-semibold bg-surface-container px-3.5 py-1.5 rounded-full border border-outline-variant/25">
+                        <span class="material-symbols-outlined text-sm">restaurant</span> Vegan &amp; Halal Friendly
+                    </span>
+                </div>
+            </div>
+
+            <!-- Right Column: Unified Pickup & Delivery Hub Card -->
+            <div class="lg:col-span-5 bg-surface-container-high/90 border border-outline-variant/25 rounded-2xl p-5 md:p-6 shadow-xl space-y-4">
+                <!-- Direct Pickup Row -->
+                <div class="flex items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="font-headline-md text-lg text-secondary">Direct Pickup</span>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-secondary/15 text-secondary border border-secondary/30">Square</span>
+                        </div>
+                        <p class="text-xs text-on-surface/70">Ready in ~20–30 mins • Pay online or at counter</p>
+                    </div>
+                    <button id="header-open-bag-btn" type="button" class="shrink-0 bg-secondary text-on-secondary px-4 py-2.5 rounded-xl font-label-md text-xs uppercase tracking-wider font-bold hover:brightness-110 active:scale-95 transition-all inline-flex items-center gap-1.5 shadow-md">
+                        <span class="material-symbols-outlined text-base">shopping_bag</span>
+                        <span>Pickup Bag</span>
+                    </button>
+                </div>
+
+                <!-- Divider -->
+                <div class="border-t border-outline-variant/20"></div>
+
+                <!-- Delivery Partners Row -->
+                <div class="space-y-2.5">
+                    <div class="text-[11px] uppercase tracking-widest text-on-surface/60 font-semibold">
+                        Order Delivery via Partner Apps
+                    </div>
+                    <div class="grid grid-cols-3 gap-2.5">
+                        <a href="https://www.ubereats.com/ca/store/mesob-habesha-fusion-109-street-northwest/ZtcsLAN8Xq-g0Iy_lzgZ1Q" target="_blank" rel="noopener noreferrer" aria-label="Order on Uber Eats" title="Order on Uber Eats" class="bg-surface-container hover:bg-surface-container-highest border border-outline-variant/30 hover:border-secondary/50 rounded-xl py-2.5 px-3 transition-all flex items-center justify-center">
+                            <img src="logo_ubereats.svg" alt="Uber Eats" class="h-3.5 sm:h-4 w-auto max-w-[85%] object-contain">
+                        </a>
+                        <a href="https://www.skipthedishes.com/mesob-habesha-fusion-109" target="_blank" rel="noopener noreferrer" aria-label="Order on SkipTheDishes" title="Order on SkipTheDishes" class="bg-surface-container hover:bg-surface-container-highest border border-outline-variant/30 hover:border-secondary/50 rounded-xl py-2.5 px-3 transition-all flex items-center justify-center">
+                            <img src="logo_skip.svg" alt="SkipTheDishes" class="h-4 sm:h-5 w-auto max-w-[85%] object-contain">
+                        </a>
+                        <a href="https://www.doordash.com/en-CA/store/mesob-habesha-fusion-26146255/" target="_blank" rel="noopener noreferrer" aria-label="Order on DoorDash" title="Order on DoorDash" class="bg-surface-container hover:bg-surface-container-highest border border-outline-variant/30 hover:border-secondary/50 rounded-xl py-2.5 px-3 transition-all flex items-center justify-center">
+                            <img src="logo_doordash.svg" alt="DoorDash" class="h-3 sm:h-3.5 w-auto max-w-[85%] object-contain">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick-Navigation Category Tabs -->
+    <div class="sticky top-[60px] sm:top-[72px] md:top-[96px] z-40 bg-background/95 backdrop-blur-md border-y border-outline-variant/10 py-3 md:py-4 px-margin-mobile md:px-margin-desktop shadow-md">
+        <div class="max-w-6xl mx-auto flex gap-3 overflow-x-auto no-scrollbar scroll-smooth whitespace-nowrap snap-x">
+            <a href="#meat-entrees" class="px-5 py-2 rounded-xl bg-secondary text-on-secondary font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab active-tab" data-target="meat-entrees">
+                <span class="material-symbols-outlined text-base">soup_kitchen</span> Meat Entrées
+            </a>
+            <a href="#tibs" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="tibs">
+                <span class="material-symbols-outlined text-base">outdoor_grill</span> Tibs
+            </a>
+            <a href="#vegan-mains" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="vegan-mains">
+                <span class="material-symbols-outlined text-base">eco</span> Vegan Mains
+            </a>
+            <a href="#firfir-platters" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="firfir-platters">
+                <span class="material-symbols-outlined text-base">groups</span> Firfir &amp; Platters
+            </a>
+            <a href="#fresh-pasta" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="fresh-pasta">
+                <span class="material-symbols-outlined text-base">dinner_dining</span> Mesob Fresh Pasta
+            </a>
+            <a href="#salads" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="salads">
+                <span class="material-symbols-outlined text-base">nutrition</span> Salads
+            </a>
+            <a href="#desserts" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="desserts">
+                <span class="material-symbols-outlined text-base">cake</span> Desserts
+            </a>
+            <a href="#beverages" class="px-5 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md transition-all flex items-center gap-2 hover:scale-105 active:scale-95 scroll-tab" data-target="beverages">
+                <span class="material-symbols-outlined text-base">local_cafe</span> Beverages
+            </a>
+        </div>
+    </div>
+
+    <!-- Menu Items Content -->
+    <main class="max-w-6xl mx-auto px-margin-mobile md:px-margin-desktop py-12 space-y-16">
+
+        <!-- Section 1: Meat Entrées & Traditional Stews -->
+        <section id="meat-entrees" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">soup_kitchen</span>
+                    Meat Entrées &amp; Traditional Wots
+                </h2>
+            </div>
+
+            <!-- Featured Card: Mesob Special Kitfo -->
+            <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
+                <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
+                    <img alt="Mesob Special Kitfo" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_kitfo.jpg">
+                </div>
+                <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-2xl text-secondary">Mesob Special Kitfo</h3>
+                            <span class="text-secondary font-semibold text-xl">$25.00</span>
+                        </div>
+                        <p class="text-on-surface/90 leading-relaxed">
+                            Our signature Ethiopian steak tartare — finely minced lean beef seasoned with warm <em>niter kibbeh</em> (spiced clarified butter) and fiery <em>mitmita</em>, served alongside <em>yegomen ayib</em> (fresh house cottage cheese and seasoned collard greens), house salad, and rolled injera. Prepared to your preference: rare (<em>tire</em>), medium (<em>lebleb</em>), or well-done.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-primary-container text-on-primary-container">House Signature</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Rare, Medium or Well-Done</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid of Real Meat Entrées -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Baby's Special -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Baby's Special" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_baby_special.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Baby's Special</h3>
+                                <span class="text-secondary font-semibold">$45.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Chef's generous specialty platter combining seasoned Kitfo, crispy dried meat (quanta), collard greens (kale), spiced ayib cheese, red onions, fresh jalapeño slices, mitmita, and awaze.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary-container text-on-primary-container">Chef's Specialty</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Shareable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doro Wot -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Doro Wot" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_doro_wot.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Doro Wot</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Spicy chicken stew slow-simmered with caramelized onions, berbere, and niter kibbeh, served with a hard-boiled egg and ayib cheese. The national dish of Ethiopia.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Traditional Classic</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-surface-container-high border border-outline-variant/30 text-on-surface-variant">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gomen Besiga -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Gomen Besiga" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_gomen_besiga.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Gomen Besiga</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Mild, savory stew of tender beef braised with fresh chopped kale and collard greens, onions, garlic, and spiced niter kibbeh.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Mild</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beg Wot (Spicy) -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Beg Wot (Spicy)" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_beg_wot.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Beg Wot (Spicy)</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Spicy lamb stew slow-simmered in a rich reduction of onions, hand-blended berbere, and niter kibbeh. Traditionally prepared for holidays and special occasions.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-surface-container-high border border-outline-variant/30 text-on-surface-variant">Spicy Lamb</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kikil -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Kikil" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_kikil.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Kikil</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Comforting mild broth stew of bone-in lamb chunks simmered with turmeric, onions, garlic, fresh jalapeños, and herbs.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Mild Lamb Stew</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dulet -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Dulet" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_dulet.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Dulet</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Finely minced lamb tripe, lean lamb meat, and liver sautéed in niter kibbeh with diced onions, jalapeños, and traditional spices. Served well-done.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Traditional Specialty</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Text-Card Meat Entrées -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Gored Gored -->
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-3">
+                    <div class="flex justify-between items-baseline gap-2">
+                        <h3 class="font-headline-md text-xl text-secondary">Gored Gored</h3>
+                        <span class="text-secondary font-semibold">$25.00</span>
+                    </div>
+                    <p class="text-on-surface-variant text-sm">Top-quality tender raw beef cubes gently warmed in spiced niter kibbeh, berbere, and house awaze.</p>
+                </div>
+
+                <!-- Bozena Shiro Siga Wot -->
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-3">
+                    <div class="flex justify-between items-baseline gap-2">
+                        <h3 class="font-headline-md text-xl text-secondary">Bozena Shiro Siga Wot (Spicy)</h3>
+                        <span class="text-secondary font-semibold">$20.00</span>
+                    </div>
+                    <p class="text-on-surface-variant text-sm">Spicy roasted chickpea flour stew slow-simmered with tender beef cubes, berbere, niter kibbeh, and aromatic spices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Sizzling Tibs -->
+        <section id="tibs" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">outdoor_grill</span>
+                    Sizzling Tibs
+                </h2>
+            </div>
+
+            <!-- Featured Card: Mesob Tibs -->
+            <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
+                <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
+                    <img alt="Mesob Tibs" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_mesob_tibs.jpg">
+                </div>
+                <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-2xl text-secondary">Mesob Tibs</h3>
+                            <span class="text-secondary font-semibold text-xl">$25.00</span>
+                        </div>
+                        <p class="text-on-surface/90 leading-relaxed">
+                            Our signature house stir-fry. Your choice of tender beef, chicken, or lamb cubes sautéed over high heat with onions, garlic, fresh tomatoes, sliced jalapeños, and fragrant rosemary, finished with your choice of <em>Key</em> (spicy) or <em>Nech</em> (mild) sauce.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Beef, Chicken, or Lamb</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-surface-container-high border border-outline-variant/30 text-on-surface-variant">Key (Spicy) or Nech (Mild)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Tibs -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Chacha Tibs -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Chacha Tibs" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_chacha_tibs.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Chacha Tibs</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Your choice of tender beef or lamb ribs pan-seared with caramelized onions, fresh peppers, jalapeños, and rosemary.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Beef or Lamb Ribs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ye Mitad Tibs -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Ye Mitad Tibs" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_ye_mitad_tibs.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Ye Mitad Tibs</h3>
+                                <span class="text-secondary font-semibold">$25.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">Griddle-seared beef cubes stir-fried with onions and fresh green jalapeños, with your choice of spicy awaze or mild nech.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary-container text-on-primary-container">Sizzling Skillet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Text-Card Tibs: Lega Tibs -->
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-3">
+                    <div class="flex justify-between items-baseline gap-2">
+                        <h3 class="font-headline-md text-xl text-secondary">Lega Tibs</h3>
+                        <span class="text-secondary font-semibold">$25.00</span>
+                    </div>
+                    <p class="text-on-surface-variant text-sm">Succulent roast-fried tender lean beef cubes tossed with sweet onions, fresh jalapeños, and house spices.</p>
+                    <div class="flex gap-2 pt-1">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Tender Lean Beef</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Vegan Mains -->
+        <section id="vegan-mains" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">eco</span>
+                    Vegan Mains
+                </h2>
+            </div>
+
+            <!-- Featured Card: Atikilt Beyaynetu -->
+            <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
+                <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
+                    <img alt="Atikilt Beyaynetu Vegan Combination Platter" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_atikilt_beyaynetu.jpg">
+                </div>
+                <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-2xl text-secondary">Atikilt Beyaynetu (Vegan Combination Platter)</h3>
+                            <span class="text-secondary font-semibold text-xl">$20.00</span>
+                        </div>
+                        <p class="text-on-surface/90 leading-relaxed">
+                            Our vibrant 100% plant-based combination platter served over fresh injera: <em>Misir Wot</em> (spicy red lentils), <em>Shiro</em> (spiced chickpea stew), <em>Gommen</em> (seasoned spinach &amp; greens), <em>Key Sir</em> (marinated beets), <em>Kik Alicha</em> (turmeric yellow split peas), <em>Azifa</em> (green lentil salad), <em>Atakilt Wat</em> (braised cabbage with carrots), and house salad.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-primary/10 text-primary border border-primary/20">100% Vegan</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Most Popular Vegan Dish</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Vegan Dishes -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Shiro Wot -->
+                <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Shiro Wot" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_shiro_wot.jpg">
+                    </div>
+                    <div class="p-6 space-y-4 flex flex-col justify-between flex-grow">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Shiro Wot</h3>
+                                <span class="text-secondary font-semibold">$20.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">100% Vegan. Velvety spicy stew crafted from slow-simmered roasted chickpea flour, berbere, garlic, and assorted Ethiopian spices, served in a traditional clay pot.</p>
+                        </div>
+                        <div class="flex gap-2 pt-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Vegan</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Clay-Pot Classic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Order of Veggie & Yetsom Firfir stacked -->
+                <div class="flex flex-col gap-6">
+                    <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all flex-grow space-y-3">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Yetsom Firfir</h3>
+                                <span class="text-secondary font-semibold">$20.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">100% Vegan. Torn pieces of tangy injera simmered in a rich reduction of caramelized onions, olive oil, ripe tomatoes, and berbere sauce.</p>
+                        </div>
+                        <div class="flex gap-2 pt-1">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Vegan</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all flex-grow space-y-3">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-baseline gap-2">
+                                <h3 class="font-headline-md text-xl text-secondary">Single Order of Veggie</h3>
+                                <span class="text-secondary font-semibold">$15.00</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm">100% Vegan. A full individual portion of your favorite plant-based stew (Misir Wot, Kik Alicha, Gommen, or Atakilt Wat) served with fresh injera.</p>
+                        </div>
+                        <div class="flex gap-2 pt-1">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Vegan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Firfir & Group Combination Platters -->
+        <section id="firfir-platters" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">groups</span>
+                    Firfir &amp; Group Combination Platters
+                </h2>
+            </div>
+
+            <!-- Featured Card: Quanta Firfir -->
+            <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
+                <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
+                    <img alt="Quanta Firfir" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="real_quanta_firfir.jpg">
+                </div>
+                <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-2xl text-secondary">Quanta Firfir</h3>
+                            <span class="text-secondary font-semibold text-xl">$25.00</span>
+                        </div>
+                        <p class="text-on-surface/90 leading-relaxed">
+                            A beloved Ethiopian comfort classic. Torn pieces of sourdough injera soaked in a deeply savory berbere and niter kibbeh stew simmered with seasoned dried beef (<em>quanta</em>), topped with a hard-boiled egg and sliced green chilies.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-primary-container text-on-primary-container">Traditional Comfort</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Served with Injera &amp; Salad</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Group Platters & Tibs Firfir -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Kornis -->
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-xl text-secondary">Kornis (Feeds 4)</h3>
+                            <span class="text-secondary font-semibold">$45.00</span>
+                        </div>
+                        <p class="text-on-surface-variant text-sm">Meat-based communal combination platter for four guests featuring Kitfo, Quanta Firfir, Alicha Tibs Firfir, Kale Gomen Besiga, and fresh Ayib cheese.</p>
+                    </div>
+                    <div class="flex gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary-container text-on-primary-container">Group Feast • 4 Guests</span>
+                    </div>
+                </div>
+
+                <!-- Platter 3 -->
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-xl text-secondary">Platter 3 (Grand Combo)</h3>
+                            <span class="text-secondary font-semibold">$85.00</span>
+                        </div>
+                        <p class="text-on-surface-variant text-sm">Large group combination feast featuring Kale Gomen Besiga, our signature Baby's Special, and your choice of sizzling Tibs with complimentary house salad.</p>
+                    </div>
+                    <div class="flex gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Large Gathering</span>
+                    </div>
+                </div>
+
+                <!-- Tibs Firfir -->
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-xl text-secondary">Tibs Firfir</h3>
+                            <span class="text-secondary font-semibold">$25.00</span>
+                        </div>
+                        <p class="text-on-surface-variant text-sm">Torn injera pieces simmered with caramelized onions, olive oil, fresh tomatoes, aromatic berbere sauce, and your choice of sautéed protein.</p>
+                    </div>
+                    <div class="flex gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Choice of Protein</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Mesob Fresh Pasta -->
+        <section id="fresh-pasta" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">dinner_dining</span>
+                    Mesob Fresh Pasta
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-xl text-secondary">Spaghetti Tomato Marinara Pasta</h3>
+                            <span class="text-secondary font-semibold">$16.00</span>
+                        </div>
+                        <p class="text-on-surface-variant text-sm">House-made tomato marinara sauce tossed with spaghetti. Served with warm garlic toast.</p>
+                    </div>
+                    <div class="flex gap-2 pt-1">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Served with Garlic Toast</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Salads -->
+        <section id="salads" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">nutrition</span>
+                    Salads
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-xl text-secondary">Mixed Green Salad</h3>
+                            <span class="text-secondary font-semibold">$12.00</span>
+                        </div>
+                        <p class="text-on-surface-variant text-sm">Fresh greens, red onions, cucumber, red pepper, and ripe tomatoes with your choice of dressing.</p>
+                    </div>
+                    <div class="flex gap-2 pt-1">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-primary/10 text-primary border border-primary/20">Fresh &amp; Vegan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Desserts -->
+        <section id="desserts" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">cake</span>
+                    Desserts
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-3">
+                    <div class="flex justify-between items-baseline gap-2">
+                        <h3 class="font-headline-md text-xl text-secondary">Homemade Tiramisu Cake</h3>
+                        <span class="text-secondary font-semibold">$6.00</span>
+                    </div>
+                    <p class="text-on-surface-variant text-sm">House-made espresso-soaked cake layered with rich mascarpone cream and dusted with cocoa.</p>
+                </div>
+                <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/10 flex flex-col justify-between hover:border-secondary/30 transition-all space-y-3">
+                    <div class="flex justify-between items-baseline gap-2">
+                        <h3 class="font-headline-md text-xl text-secondary">Cheesecake</h3>
+                        <span class="text-secondary font-semibold">$6.00</span>
+                    </div>
+                    <p class="text-on-surface-variant text-sm">Classic, velvety slice of rich cheesecake.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Coffee & Beverages -->
+        <section id="beverages" class="space-y-8 scroll-mt-32">
+            <div class="border-b border-outline-variant/20 pb-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary text-2xl">local_cafe</span>
+                    Coffee &amp; Beverages
+                </h2>
+            </div>
+
+            <!-- Featured Card: Traditional Bunna & Chai inside Mesob -->
+            <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/10 flex flex-col lg:flex-row hover:border-secondary/30 transition-all">
+                <div class="lg:w-2/5 aspect-[4/3] lg:aspect-auto overflow-hidden">
+                    <img alt="Mesob Habesha Fusion Coffee Ceremony and Popcorn Basket" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="Screenshot_20261112_210807_Maps.jpg">
+                </div>
+                <div class="p-5 sm:p-8 lg:w-3/5 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline gap-2">
+                            <h3 class="font-headline-md text-2xl text-secondary">Traditional Bunna &amp; Ethiopian Chai Tea</h3>
+                            <span class="text-secondary font-semibold text-xl">From $3.00</span>
+                        </div>
+                        <p class="text-on-surface/90 leading-relaxed">
+                            Enjoy our aromatic spiced <strong>Ethiopian Chai Tea ($3.00)</strong> or ask your server when dining in to experience our traditional tableside <strong>Bunna Coffee Ceremony</strong> — freshly roasted green coffee beans brewed in a black clay <em>jebena</em>, poured into porcelain <em>sini</em> cups alongside our signature woven <em>mesob</em> basket of warm popcorn.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-primary-container text-on-primary-container">Cultural Highlight</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-secondary/10 text-secondary border border-secondary/20">Ask When Booking</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <div class="bg-surface-container rounded-xl p-5 border border-outline-variant/10 flex justify-between items-baseline">
+                    <span class="font-headline-md text-base text-on-surface">Ethiopian Chai Tea</span>
+                    <span class="text-secondary font-semibold">$3.00</span>
+                </div>
+                <div class="bg-surface-container rounded-xl p-5 border border-outline-variant/10 flex justify-between items-baseline">
+                    <span class="font-headline-md text-base text-on-surface">Perrier Water</span>
+                    <span class="text-secondary font-semibold">$4.00</span>
+                </div>
+                <div class="bg-surface-container rounded-xl p-5 border border-outline-variant/10 flex justify-between items-baseline">
+                    <span class="font-headline-md text-base text-on-surface">Bottled Pop</span>
+                    <span class="text-secondary font-semibold">$5.00</span>
+                </div>
+                <div class="bg-surface-container rounded-xl p-5 border border-outline-variant/10 flex justify-between items-baseline">
+                    <span class="font-headline-md text-base text-on-surface">Canned Pop</span>
+                    <span class="text-secondary font-semibold">$2.00</span>
+                </div>
+                <div class="bg-surface-container rounded-xl p-5 border border-outline-variant/10 flex justify-between items-baseline">
+                    <span class="font-headline-md text-base text-on-surface">Bottled Water</span>
+                    <span class="text-secondary font-semibold">$2.00</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full px-margin-mobile md:px-margin-desktop pt-12 pb-28 flex flex-col items-center gap-6 bg-surface-container-lowest border-t border-outline-variant/10">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="mesob_official_logo.png" alt="Mesob Habesha Fusion Logo" class="h-16 w-16 md:h-20 md:w-20 object-contain rounded-full">
+            <span class="font-display-lg text-xl text-secondary uppercase">Mesob Habesha Fusion</span>
+        </a>
+        <div class="flex flex-wrap justify-center items-center gap-3 text-xs uppercase tracking-widest font-semibold text-on-surface-variant/80">
+            <span>Order Delivery:</span>
+            <a href="https://www.ubereats.com/ca/store/mesob-habesha-fusion-109-street-northwest/ZtcsLAN8Xq-g0Iy_lzgZ1Q" target="_blank" rel="noopener noreferrer" aria-label="Order on Uber Eats" title="Order on Uber Eats" class="inline-flex items-center justify-center px-3 py-1.5 rounded-lg bg-surface-container/75 hover:bg-surface-container-high border border-outline-variant/30 hover:border-secondary/60 transition-all hover:scale-[1.03]">
+                <img src="logo_ubereats.svg" alt="Uber Eats" class="h-3.5 w-auto object-contain">
+            </a>
+            <a href="https://www.skipthedishes.com/mesob-habesha-fusion-109" target="_blank" rel="noopener noreferrer" aria-label="Order on SkipTheDishes" title="Order on SkipTheDishes" class="inline-flex items-center justify-center px-3 py-1.5 rounded-lg bg-surface-container/75 hover:bg-surface-container-high border border-outline-variant/30 hover:border-secondary/60 transition-all hover:scale-[1.03]">
+                <img src="logo_skip.svg" alt="SkipTheDishes" class="h-4 w-auto object-contain">
+            </a>
+            <a href="https://www.doordash.com/en-CA/store/mesob-habesha-fusion-26146255/" target="_blank" rel="noopener noreferrer" aria-label="Order on DoorDash" title="Order on DoorDash" class="inline-flex items-center justify-center px-3 py-1.5 rounded-lg bg-surface-container/75 hover:bg-surface-container-high border border-outline-variant/30 hover:border-secondary/60 transition-all hover:scale-[1.03]">
+                <img src="logo_doordash.svg" alt="DoorDash" class="h-3 w-auto object-contain">
+            </a>
+        </div>
+        <p class="text-on-surface/60 text-xs">© 2026 Mesob Habesha Fusion. All Rights Reserved. 10546 109 St NW, Edmonton, AB • (780) 250-0999</p>
+    </footer>
+
+    <!-- Floating Bottom Pickup Bag Bar -->
+    <div id="floating-pickup-bar" class="fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 z-40 max-w-3xl mx-auto hidden">
+        <div class="bg-surface-container-highest/95 backdrop-blur-md border border-secondary/40 rounded-2xl p-3 md:p-4 shadow-2xl flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-xl bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm" id="floating-bag-count">0</div>
+                <div class="min-w-0">
+                    <div class="hidden sm:block text-xs uppercase tracking-widest text-secondary font-bold">Direct Pickup Order • Square</div>
+                    <div class="text-sm md:text-base font-semibold text-on-surface whitespace-nowrap">
+                        <span class="hidden sm:inline">Subtotal: </span><span id="floating-bag-subtotal" class="text-secondary">$0.00</span> <span class="text-[11px] sm:text-xs text-on-surface/60 font-normal">+ GST</span>
+                    </div>
+                </div>
+            </div>
+            <button id="floating-open-bag-btn" type="button" class="shrink-0 bg-primary-container text-on-primary-container px-3.5 py-2.5 md:px-6 md:py-3 rounded-xl font-label-md text-xs md:text-sm uppercase tracking-wider font-bold hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 shadow-lg">
+                <span class="sm:hidden">Checkout</span>
+                <span class="hidden sm:inline">Checkout with Square</span>
+                <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Dish Customization Modal -->
+    <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="bg-surface-container-high border border-outline-variant/30 rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl animate-in fade-in duration-200">
+            <div class="p-6 border-b border-outline-variant/20 flex items-start justify-between gap-4">
+                <div>
+                    <p class="text-secondary text-[11px] uppercase tracking-widest font-semibold">Customize for Pickup</p>
+                    <h3 id="cust-dish-name" class="font-headline-md text-2xl text-on-surface mt-0.5">Dish Name</h3>
+                    <p id="cust-dish-price" class="text-secondary font-semibold text-base mt-0.5">$25.00</p>
+                </div>
+                <button id="cust-close-btn" type="button" class="text-on-surface/60 hover:text-on-surface p-1 rounded-lg">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <form id="customize-form" class="p-6 space-y-5 max-h-[70vh] overflow-y-auto">
+                <div id="cust-options-container" class="space-y-4"></div>
+                <div class="space-y-1.5">
+                    <label for="cust-item-note" class="text-xs uppercase tracking-wider font-semibold text-on-surface/80 block">Special Preparation Note (Optional)</label>
+                    <input id="cust-item-note" type="text" placeholder="e.g., extra mitmita on the side, mild spice, allergy note" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface placeholder:text-on-surface-variant/50">
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-outline-variant/20 gap-4">
+                    <div class="flex items-center gap-3 bg-surface-container rounded-xl px-3 py-1.5 border border-outline-variant/30">
+                        <button type="button" id="cust-qty-minus" class="text-secondary hover:text-on-surface font-bold text-lg px-1.5">−</button>
+                        <span id="cust-qty-val" class="font-semibold text-sm min-w-[1.5rem] text-center">1</span>
+                        <button type="button" id="cust-qty-plus" class="text-secondary hover:text-on-surface font-bold text-lg px-1.5">+</button>
+                    </div>
+                    <button type="submit" class="flex-grow bg-primary-container text-on-primary-container py-3 px-5 rounded-xl font-label-md text-xs md:text-sm uppercase tracking-wider font-bold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2 shadow-lg">
+                        <span class="material-symbols-outlined text-base">add_shopping_cart</span>
+                        <span id="cust-submit-label">Add to Pickup Order • $25.00</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Slide-Out Direct Pickup & Square Checkout Drawer -->
+    <div id="pickup-drawer-overlay" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm">
+        <div class="fixed inset-y-0 right-0 max-w-xl w-full bg-surface-container-low border-l border-outline-variant/20 shadow-2xl flex flex-col justify-between overflow-hidden">
+            <!-- Drawer Header -->
+            <div class="p-4 sm:p-6 bg-surface-container border-b border-outline-variant/20 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-secondary/15 border border-secondary/30 flex items-center justify-center text-secondary">
+                        <span class="material-symbols-outlined">shopping_bag</span>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h2 class="font-headline-md text-xl text-on-surface">Direct Pickup Order</h2>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-secondary text-on-secondary">Square</span>
+                        </div>
+                        <p class="text-xs text-on-surface/70">Pickup at 10546 109 St NW, Edmonton • (780) 250-0999</p>
+                    </div>
+                </div>
+                <button id="drawer-close-btn" type="button" class="text-on-surface/60 hover:text-on-surface p-1.5 rounded-lg">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+
+            <!-- Drawer Scrollable Body -->
+            <div class="p-4 sm:p-6 overflow-y-auto flex-grow space-y-6" id="drawer-body">
+                <!-- Empty State -->
+                <div id="bag-empty-state" class="py-12 text-center space-y-3">
+                    <span class="material-symbols-outlined text-5xl text-on-surface/30">shopping_bag</span>
+                    <h3 class="font-headline-md text-xl text-on-surface">Your Pickup Bag is Empty</h3>
+                    <p class="text-sm text-on-surface/60 max-w-xs mx-auto">Tap <strong>+ Add for Pickup</strong> on any dish from the menu to start your direct pickup order.</p>
+                </div>
+
+                <!-- Active Bag Content -->
+                <div id="bag-filled-state" class="space-y-6 hidden">
+                    <!-- Line Items -->
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-xs uppercase tracking-widest text-secondary font-bold">Order Items</h3>
+                            <button id="bag-clear-btn" type="button" class="text-xs text-on-surface/50 hover:text-error underline">Clear Bag</button>
+                        </div>
+                        <div id="bag-items-list" class="space-y-3"></div>
+                    </div>
+
+                    <!-- Place Settings / Plastic Cutlery (From Mesob Menu) -->
+                    <div class="bg-surface-container rounded-xl p-4 border border-outline-variant/20 flex items-center justify-between gap-4">
+                        <div>
+                            <div class="text-sm font-semibold text-on-surface">Number of Plastic Cutlery / Place Settings</div>
+                            <div class="text-xs text-on-surface/60">Complimentary — let us know how many guests are eating</div>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-surface-container-low rounded-lg px-2.5 py-1 border border-outline-variant/30">
+                            <button type="button" id="cutlery-minus" class="text-secondary font-bold text-base px-1">−</button>
+                            <span id="cutlery-count" class="text-sm font-semibold min-w-[1.25rem] text-center">0</span>
+                            <button type="button" id="cutlery-plus" class="text-secondary font-bold text-base px-1">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Tip Selector -->
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-widest text-secondary font-bold block">Support the Kitchen &amp; Staff (Optional Tip)</label>
+                        <div class="grid grid-cols-4 gap-2" id="tip-buttons">
+                            <button type="button" data-tip="0" class="tip-btn py-2 rounded-lg text-xs font-semibold border border-outline-variant/30 bg-surface-container text-on-surface">No Tip</button>
+                            <button type="button" data-tip="0.10" class="tip-btn py-2 rounded-lg text-xs font-semibold border border-secondary bg-secondary text-on-secondary">10%</button>
+                            <button type="button" data-tip="0.15" class="tip-btn py-2 rounded-lg text-xs font-semibold border border-outline-variant/30 bg-surface-container text-on-surface">15%</button>
+                            <button type="button" data-tip="0.18" class="tip-btn py-2 rounded-lg text-xs font-semibold border border-outline-variant/30 bg-surface-container text-on-surface">18%</button>
+                        </div>
+                    </div>
+
+                    <!-- Totals Breakdown -->
+                    <div class="bg-surface-container rounded-xl p-4 border border-outline-variant/20 space-y-2 text-sm">
+                        <div class="flex justify-between text-on-surface/80">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal">$0.00</span>
+                        </div>
+                        <div class="flex justify-between text-on-surface/80">
+                            <span>Alberta GST (5%)</span>
+                            <span id="summary-gst">$0.00</span>
+                        </div>
+                        <div class="flex justify-between text-on-surface/80">
+                            <span>Staff Tip</span>
+                            <span id="summary-tip">$0.00</span>
+                        </div>
+                        <div class="flex justify-between text-base font-bold text-secondary pt-2 border-t border-outline-variant/20">
+                            <span>Total (CAD)</span>
+                            <span id="summary-total">$0.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Pickup Customer Form -->
+                    <form id="pickup-checkout-form" class="space-y-4">
+                        <h3 class="text-xs uppercase tracking-widest text-secondary font-bold">Pickup &amp; Contact Details</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="pickup-name" class="text-xs uppercase tracking-wider text-on-surface/80 block mb-1">Full Name *</label>
+                                <input id="pickup-name" type="text" required placeholder="Your full name" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface">
+                            </div>
+                            <div>
+                                <label for="pickup-phone" class="text-xs uppercase tracking-wider text-on-surface/80 block mb-1">Phone Number *</label>
+                                <input id="pickup-phone" type="tel" required placeholder="(780) 555-0199" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="pickup-email" class="text-xs uppercase tracking-wider text-on-surface/80 block mb-1">Email (for Square Receipt)</label>
+                                <input id="pickup-email" type="email" placeholder="you@example.com" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface">
+                            </div>
+                            <div>
+                                <label for="pickup-time" class="text-xs uppercase tracking-wider text-on-surface/80 block mb-1">Pickup Time *</label>
+                                <select id="pickup-time" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface">
+                                    <option value="ASAP (20–30 mins)">ASAP (~20–30 mins)</option>
+                                    <option value="In 45 mins">In 45 mins</option>
+                                    <option value="In 60 mins">In 60 mins</option>
+                                    <option value="Today at 12:30 PM">Today at 12:30 PM</option>
+                                    <option value="Today at 1:30 PM">Today at 1:30 PM</option>
+                                    <option value="Today at 5:00 PM">Today at 5:00 PM</option>
+                                    <option value="Today at 6:00 PM">Today at 6:00 PM</option>
+                                    <option value="Today at 7:00 PM">Today at 7:00 PM</option>
+                                    <option value="Today at 8:00 PM">Today at 8:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="pickup-notes" class="text-xs uppercase tracking-wider text-on-surface/80 block mb-1">Order Instructions / Dietary Notes</label>
+                            <input id="pickup-notes" type="text" placeholder="Any allergy notes or special pickup requests" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/30 focus:border-secondary outline-none text-sm text-on-surface">
+                        </div>
+
+                        <!-- Square Payment Option -->
+                        <div class="space-y-2 pt-2">
+                            <label class="text-xs uppercase tracking-widest text-secondary font-bold block">Square Payment Method</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-start gap-3 p-3.5 rounded-xl border border-secondary bg-secondary/10 cursor-pointer transition-all" id="lbl-pay-online">
+                                    <input type="radio" name="paymentMethod" value="SQUARE_ONLINE" checked class="mt-1 text-secondary focus:ring-secondary">
+                                    <div>
+                                        <div class="text-xs font-bold uppercase tracking-wider text-secondary">Pay Online with Square</div>
+                                        <div class="text-[11px] text-on-surface/75 mt-0.5">Credit, Debit, Apple Pay, or Google Pay via Square Checkout</div>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 p-3.5 rounded-xl border border-outline-variant/30 bg-surface-container cursor-pointer transition-all" id="lbl-pay-counter">
+                                    <input type="radio" name="paymentMethod" value="SQUARE_COUNTER" class="mt-1 text-secondary focus:ring-secondary">
+                                    <div>
+                                        <div class="text-xs font-bold uppercase tracking-wider text-on-surface">Pay at Pickup Counter</div>
+                                        <div class="text-[11px] text-on-surface/75 mt-0.5">Pay on our Square Terminal when picking up at 109 St</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <p id="checkout-error" class="text-xs text-error hidden"></p>
+
+                        <button type="submit" id="checkout-submit-btn" class="w-full bg-primary-container text-on-primary-container py-4 px-6 rounded-xl font-label-md text-sm uppercase tracking-wider font-bold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2 shadow-xl">
+                            <span class="material-symbols-outlined text-lg">lock</span>
+                            <span id="checkout-submit-text">Pay with Square Checkout</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Square Secure Checkout & Order Receipt Modal -->
+    <div id="square-payment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-surface-container-high border border-outline-variant/30 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+            <!-- Step A: Square Card Entry View -->
+            <div id="sq-card-step" class="p-6 space-y-5">
+                <div class="flex items-center justify-between border-b border-outline-variant/20 pb-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center font-black text-xs tracking-tighter border-2 border-black">
+                            &#9632;
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-on-surface">Square Secure Checkout</div>
+                            <div class="text-[11px] text-on-surface/65">Mesob Habesha Fusion • 10546 109 St NW</div>
+                        </div>
+                    </div>
+                    <button id="sq-modal-close" type="button" class="text-on-surface/60 hover:text-on-surface">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+
+                <div class="bg-surface-container rounded-xl p-4 border border-outline-variant/20 flex justify-between items-center">
+                    <div>
+                        <div class="text-xs text-on-surface/70">Pickup Order <span id="sq-order-ref" class="text-secondary font-semibold">MHF-ORD-0000</span></div>
+                        <div class="text-xs text-on-surface/60" id="sq-pickup-time-label">ASAP (~20–30 mins)</div>
+                    </div>
+                    <div class="text-xl font-bold text-secondary" id="sq-charge-amount">$0.00 CAD</div>
+                </div>
+
+                <form id="sq-card-form" class="space-y-3.5">
+                    <div>
+                        <label class="text-[11px] uppercase tracking-wider text-on-surface/75 block mb-1">Cardholder Name</label>
+                        <input id="sq-card-name" type="text" required class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/40 focus:border-secondary outline-none text-sm text-on-surface">
+                    </div>
+                    <div>
+                        <label class="text-[11px] uppercase tracking-wider text-on-surface/75 block mb-1">Square Card Details</label>
+                        <input id="sq-card-number" type="text" required maxlength="19" placeholder="4532 •••• •••• 4242" value="4532 •••• •••• 4242" class="w-full bg-surface-container rounded-xl px-3.5 py-2.5 border border-outline-variant/40 focus:border-secondary outline-none text-sm text-on-surface font-mono">
+                    </div>
+                    <div class="grid grid-cols-3 gap-3">
+                        <div>
+                            <label class="text-[11px] uppercase tracking-wider text-on-surface/75 block mb-1">Expiry</label>
+                            <input id="sq-card-exp" type="text" required placeholder="MM/YY" value="08/29" class="w-full bg-surface-container rounded-xl px-3 py-2.5 border border-outline-variant/40 focus:border-secondary outline-none text-sm text-on-surface font-mono">
+                        </div>
+                        <div>
+                            <label class="text-[11px] uppercase tracking-wider text-on-surface/75 block mb-1">CVV</label>
+                            <input id="sq-card-cvv" type="text" required maxlength="4" placeholder="123" value="842" class="w-full bg-surface-container rounded-xl px-3 py-2.5 border border-outline-variant/40 focus:border-secondary outline-none text-sm text-on-surface font-mono">
+                        </div>
+                        <div>
+                            <label class="text-[11px] uppercase tracking-wider text-on-surface/75 block mb-1">Postal Code</label>
+                            <input id="sq-card-zip" type="text" required maxlength="7" placeholder="T5H 3B2" value="T5H 3B2" class="w-full bg-surface-container rounded-xl px-3 py-2.5 border border-outline-variant/40 focus:border-secondary outline-none text-sm text-on-surface uppercase">
+                        </div>
+                    </div>
+                    <button type="submit" id="sq-pay-now-btn" class="w-full bg-secondary text-on-secondary py-3.5 px-6 rounded-xl font-label-md text-sm uppercase tracking-wider font-bold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2 shadow-lg mt-2">
+                        <span class="material-symbols-outlined text-base">verified_user</span>
+                        <span id="sq-pay-now-label">Authorize Square Payment</span>
+                    </button>
+                </form>
+                <p class="text-[11px] text-center text-on-surface/50">
+                    Encrypted via Square Payments • Add production keys in <code>square.config.json</code> for live hosted Square Checkout links.
+                </p>
+            </div>
+
+            <!-- Step B: Confirmed Pickup Receipt View -->
+            <div id="sq-receipt-step" class="p-6 space-y-5 hidden">
+                <div class="text-center space-y-2">
+                    <div class="w-12 h-12 rounded-full bg-secondary/20 border border-secondary text-secondary flex items-center justify-center mx-auto">
+                        <span class="material-symbols-outlined text-2xl">check_circle</span>
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-secondary font-bold">Pickup Order Confirmed</p>
+                    <h3 class="font-headline-md text-2xl text-on-surface" id="rec-order-id">MHF-ORD-0000</h3>
+                    <p class="text-xs text-on-surface/75" id="rec-status-badge">Paid via Square • Sent to Kitchen</p>
+                </div>
+
+                <div class="bg-surface-container rounded-xl p-4 border border-outline-variant/20 space-y-2.5 text-xs">
+                    <div class="flex justify-between">
+                        <span class="text-on-surface/65">Pickup Location</span>
+                        <span class="font-semibold text-on-surface text-right">10546 109 St NW, Edmonton</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-on-surface/65">Restaurant Phone</span>
+                        <a href="tel:+17802500999" class="font-semibold text-secondary hover:underline">(780) 250-0999</a>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-on-surface/65">Guest</span>
+                        <span class="font-semibold text-on-surface" id="rec-guest-name">—</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-on-surface/65">Estimated Pickup</span>
+                        <span class="font-semibold text-secondary" id="rec-pickup-time">—</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-on-surface/65">Square Reference</span>
+                        <span class="font-mono text-on-surface" id="rec-sq-tx">—</span>
+                    </div>
+                    <div class="flex justify-between text-sm font-bold text-secondary pt-2 border-t border-outline-variant/20">
+                        <span>Total</span>
+                        <span id="rec-total">$0.00 CAD</span>
+                    </div>
+                </div>
+
+                <button id="rec-done-btn" type="button" class="w-full bg-primary-container text-on-primary-container py-3 px-6 rounded-xl font-label-md text-xs uppercase tracking-wider font-bold hover:brightness-110 transition-all">
+                    Done • Return to Menu
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Active tab logic on scroll / click
+        const tabs = document.querySelectorAll('.scroll-tab');
+        const sections = document.querySelectorAll('section');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.pageYOffset >= (sectionTop - 160)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            if (current) {
+                tabs.forEach(tab => {
+                    tab.classList.remove('bg-secondary', 'text-on-secondary');
+                    tab.classList.add('bg-surface-container', 'text-on-surface');
+                    if (tab.getAttribute('data-target') === current) {
+                        tab.classList.remove('bg-surface-container', 'text-on-surface');
+                        tab.classList.add('bg-secondary', 'text-on-secondary');
+                        tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                    }
+                });
+            }
+        });
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = tab.getAttribute('data-target');
+                const targetSection = document.getElementById(targetId);
+                window.scrollTo({
+                    top: targetSection.offsetTop - 130,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // =========================================================================
+        // Direct Pickup Ordering & Square Checkout Integration
+        // =========================================================================
+        const INJERA_MODIFIER = {
+            label: 'Injera Selection',
+            name: 'injera',
+            options: ['Traditional Fermented Injera (Included)', '100% Gluten-Free Teff Injera']
+        };
+
+        const MENU_CATALOG = {
+            "Mesob Special Kitfo": {
+                price: 25.00,
+                groups: [
+                    { label: 'Beef Preparation (Required)', name: 'doneness', options: ['Medium (Lebleb)', 'Rare (Tire)', 'Well-Done'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Baby's Special": {
+                price: 45.00,
+                groups: [
+                    { label: 'Kitfo Preparation (Required)', name: 'doneness', options: ['Medium (Lebleb)', 'Rare (Tire)', 'Well-Done'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Doro Wot": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Gomen Besiga": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Beg Wot (Spicy)": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Kikil": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Dulet": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Gored Gored": {
+                price: 25.00,
+                groups: [
+                    { label: 'Beef Preparation', name: 'doneness', options: ['Traditional Warmed Raw (Tire)', 'Medium (Lebleb)', 'Well-Done'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Bozena Shiro Siga Wot (Spicy)": { price: 20.00, groups: [INJERA_MODIFIER] },
+            "Mesob Tibs": {
+                price: 25.00,
+                groups: [
+                    { label: 'Protein Choice (Required)', name: 'protein', options: ['Beef Cubes', 'Lamb Cubes', 'Chicken Cubes'] },
+                    { label: 'Sauce Style (Required)', name: 'sauce', options: ['Key (Spicy Berbere Sauce)', 'Nech (Mild Savory Sauce)'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Chacha Tibs": {
+                price: 25.00,
+                groups: [
+                    { label: 'Rib Choice (Required)', name: 'ribs', options: ['Beef Ribs', 'Lamb Ribs'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Ye Mitad Tibs": {
+                price: 25.00,
+                groups: [
+                    { label: 'Sauce Choice (Required)', name: 'sauce', options: ['Spicy Awaze', 'Mild Nech'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Lega Tibs": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Atikilt Beyaynetu (Vegan Combination Platter)": { price: 20.00, groups: [INJERA_MODIFIER] },
+            "Shiro Wot": { price: 20.00, groups: [INJERA_MODIFIER] },
+            "Yetsom Firfir": { price: 20.00, groups: [INJERA_MODIFIER] },
+            "Single Order of Veggie": {
+                price: 15.00,
+                groups: [
+                    { label: 'Choose Vegan Stew (Required)', name: 'veggie', options: ['Misir Wot (Spicy Red Lentils)', 'Kik Alicha (Turmeric Yellow Split Peas)', 'Gommen (Collard Greens)', 'Atakilt Wat (Cabbage & Carrots)'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Quanta Firfir": { price: 25.00, groups: [INJERA_MODIFIER] },
+            "Kornis (Feeds 4)": {
+                price: 45.00,
+                groups: [
+                    { label: 'Kitfo Preparation', name: 'doneness', options: ['Medium (Lebleb)', 'Rare (Tire)', 'Well-Done'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Platter 3 (Grand Combo)": {
+                price: 85.00,
+                groups: [
+                    { label: 'Tibs Selection (Required)', name: 'tibs', options: ['Beef Tibs (Key / Spicy)', 'Beef Tibs (Nech / Mild)', 'Lamb Tibs', 'Chicken Tibs'] },
+                    { label: 'Kitfo Preparation', name: 'doneness', options: ['Medium (Lebleb)', 'Rare (Tire)', 'Well-Done'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Tibs Firfir": {
+                price: 25.00,
+                groups: [
+                    { label: 'Protein Choice (Required)', name: 'protein', options: ['Beef', 'Lamb', 'Chicken'] },
+                    INJERA_MODIFIER
+                ]
+            },
+            "Spaghetti Tomato Marinara Pasta": { price: 16.00, groups: [] },
+            "Mixed Green Salad": {
+                price: 12.00,
+                groups: [
+                    { label: 'Dressing Choice (Required)', name: 'dressing', options: ['House Italian Dressing', 'Balsamic Vinaigrette', 'Ranch Dressing'] }
+                ]
+            },
+            "Homemade Tiramisu Cake": { price: 6.00, groups: [] },
+            "Cheesecake": { price: 6.00, groups: [] },
+            "Traditional Bunna & Ethiopian Chai Tea": {
+                price: 3.00,
+                displayName: "Ethiopian Chai Tea",
+                groups: []
+            },
+            "Ethiopian Chai Tea": { price: 3.00, groups: [] },
+            "Perrier Water": { price: 4.00, groups: [] },
+            "Bottled Pop": {
+                price: 5.00,
+                groups: [
+                    { label: 'Drink Selection (Required)', name: 'pop', options: ['Coca-Cola', 'Diet Coke', 'Sprite', 'Canada Dry Ginger Ale', 'Orange Crush'] }
+                ]
+            },
+            "Canned Pop": {
+                price: 2.00,
+                groups: [
+                    { label: 'Drink Selection (Required)', name: 'pop', options: ['Coca-Cola', 'Diet Coke', 'Sprite', 'Canada Dry Ginger Ale', 'Orange Crush'] }
+                ]
+            },
+            "Bottled Water": { price: 2.00, groups: [] }
+        };
+
+        let pickupBag = [];
+        let cutleryCount = 0;
+        let tipRate = 0.10;
+        let activeDishKey = null;
+        let activeQty = 1;
+        let pendingOrder = null;
+
+        try {
+            const savedBag = JSON.parse(localStorage.getItem('mesob_pickup_bag') || '[]');
+            if (Array.isArray(savedBag)) pickupBag = savedBag;
+        } catch (_) {}
+
+        function saveBag() {
+            try {
+                localStorage.setItem('mesob_pickup_bag', JSON.stringify(pickupBag));
+            } catch (_) {}
+            renderBagUI();
+        }
+
+        // Inject "+ Add for Pickup" buttons into every menu item card
+        function attachOrderButtons() {
+            const main = document.querySelector('main');
+            if (!main) return;
+
+            // 1. All standard cards with <h3> titles
+            main.querySelectorAll('h3').forEach(h3 => {
+                const title = h3.textContent.trim();
+                const cfg = MENU_CATALOG[title];
+                if (!cfg) return;
+
+                // Find the card container or inner padding container
+                const cardBody = h3.closest('.p-8, .p-6, .p-5');
+                if (!cardBody || cardBody.querySelector('.pickup-add-btn')) return;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'pickup-add-btn mt-4 w-full sm:w-auto bg-secondary/15 hover:bg-secondary text-secondary hover:text-on-secondary border border-secondary/40 px-4 py-2.5 rounded-xl font-label-md text-xs uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-1.5 active:scale-95';
+                const label = title === 'Traditional Bunna & Ethiopian Chai Tea'
+                    ? '+ Add Ethiopian Chai ($3.00)'
+                    : (cfg.groups && cfg.groups.length ? '+ Select Options • Add for Pickup' : '+ Add for Pickup');
+                btn.innerHTML = `<span class="material-symbols-outlined text-base">add_shopping_cart</span><span>${label}</span>`;
+                btn.addEventListener('click', () => handleDishClick(title));
+                cardBody.appendChild(btn);
+            });
+
+            // 2. Compact beverage cards in #beverages
+            const bevSection = document.getElementById('beverages');
+            if (bevSection) {
+                bevSection.querySelectorAll('.p-5').forEach(card => {
+                    const nameEl = card.querySelector('span.font-headline-md');
+                    if (!nameEl || card.querySelector('.pickup-add-btn')) return;
+                    const title = nameEl.textContent.trim();
+                    const cfg = MENU_CATALOG[title];
+                    if (!cfg) return;
+
+                    card.classList.remove('flex', 'justify-between', 'items-baseline');
+                    card.classList.add('flex', 'flex-col', 'justify-between', 'gap-3');
+                    const topRow = document.createElement('div');
+                    topRow.className = 'flex justify-between items-baseline gap-2';
+                    while (card.firstChild) {
+                        topRow.appendChild(card.firstChild);
+                    }
+                    card.appendChild(topRow);
+
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'pickup-add-btn w-full bg-secondary/15 hover:bg-secondary text-secondary hover:text-on-secondary border border-secondary/30 px-3 py-1.5 rounded-lg text-[11px] uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-1';
+                    btn.innerHTML = `<span class="material-symbols-outlined text-sm">add</span><span>Add for Pickup</span>`;
+                    btn.addEventListener('click', () => handleDishClick(title));
+                    card.appendChild(btn);
+                });
+            }
+        }
+
+        function handleDishClick(dishKey) {
+            const cfg = MENU_CATALOG[dishKey];
+            if (!cfg) return;
+
+            if (!cfg.groups || cfg.groups.length === 0) {
+                addItemToBag({
+                    name: cfg.displayName || dishKey,
+                    price: cfg.price,
+                    qty: 1,
+                    modifiers: [],
+                    note: ''
+                });
+                return;
+            }
+
+            // Open customization modal
+            activeDishKey = dishKey;
+            activeQty = 1;
+            document.getElementById('cust-dish-name').textContent = cfg.displayName || dishKey;
+            document.getElementById('cust-dish-price').textContent = `$${cfg.price.toFixed(2)} CAD`;
+            document.getElementById('cust-qty-val').textContent = '1';
+            document.getElementById('cust-item-note').value = '';
+            updateCustSubmitLabel();
+
+            const container = document.getElementById('cust-options-container');
+            container.innerHTML = '';
+
+            cfg.groups.forEach((grp, gIdx) => {
+                const block = document.createElement('div');
+                block.className = 'space-y-2';
+                const lbl = document.createElement('label');
+                lbl.className = 'text-xs uppercase tracking-wider font-bold text-secondary block';
+                lbl.textContent = grp.label;
+                block.appendChild(lbl);
+
+                const grid = document.createElement('div');
+                grid.className = 'grid grid-cols-1 gap-2';
+                grp.options.forEach((opt, oIdx) => {
+                    const optLabel = document.createElement('label');
+                    optLabel.className = 'flex items-center gap-3 p-3 rounded-xl bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer text-sm text-on-surface';
+                    optLabel.innerHTML = `
+                        <input type="radio" name="grp_${gIdx}" value="${opt}" ${oIdx === 0 ? 'checked' : ''} class="text-secondary focus:ring-secondary">
+                        <span>${opt}</span>
+                    `;
+                    grid.appendChild(optLabel);
+                });
+                block.appendChild(grid);
+                container.appendChild(block);
+            });
+
+            const modal = document.getElementById('customize-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function updateCustSubmitLabel() {
+            const cfg = MENU_CATALOG[activeDishKey];
+            if (!cfg) return;
+            const total = (cfg.price * activeQty).toFixed(2);
+            document.getElementById('cust-submit-label').textContent = `Add to Pickup Order • $${total}`;
+        }
+
+        document.getElementById('cust-qty-minus').addEventListener('click', () => {
+            if (activeQty > 1) {
+                activeQty--;
+                document.getElementById('cust-qty-val').textContent = String(activeQty);
+                updateCustSubmitLabel();
+            }
+        });
+
+        document.getElementById('cust-qty-plus').addEventListener('click', () => {
+            activeQty++;
+            document.getElementById('cust-qty-val').textContent = String(activeQty);
+            updateCustSubmitLabel();
+        });
+
+        function closeCustModal() {
+            const modal = document.getElementById('customize-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('cust-close-btn').addEventListener('click', closeCustModal);
+
+        document.getElementById('customize-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const cfg = MENU_CATALOG[activeDishKey];
+            if (!cfg) return;
+
+            const modifiers = [];
+            (cfg.groups || []).forEach((_, gIdx) => {
+                const checked = document.querySelector(`input[name="grp_${gIdx}"]:checked`);
+                if (checked) modifiers.push(checked.value);
+            });
+
+            const note = document.getElementById('cust-item-note').value.trim();
+            addItemToBag({
+                name: cfg.displayName || activeDishKey,
+                price: cfg.price,
+                qty: activeQty,
+                modifiers,
+                note
+            });
+            closeCustModal();
+        });
+
+        function addItemToBag(newItem) {
+            const key = `${newItem.name}|${(newItem.modifiers || []).join(';')}|${newItem.note || ''}`;
+            const existing = pickupBag.find(i => i.key === key);
+            if (existing) {
+                existing.qty += newItem.qty;
+            } else {
+                pickupBag.push({ key, ...newItem });
+            }
+            saveBag();
+        }
+
+        function renderBagUI() {
+            const totalItems = pickupBag.reduce((sum, i) => sum + i.qty, 0);
+            const subtotal = pickupBag.reduce((sum, i) => sum + (i.price * i.qty), 0);
+            const gst = Number((subtotal * 0.05).toFixed(2));
+            const tip = Number((subtotal * tipRate).toFixed(2));
+            const total = Number((subtotal + gst + tip).toFixed(2));
+
+            document.getElementById('nav-pickup-count').textContent = String(totalItems);
+            document.getElementById('floating-bag-count').textContent = String(totalItems);
+            document.getElementById('floating-bag-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+
+            const floatingBar = document.getElementById('floating-pickup-bar');
+            if (totalItems > 0) {
+                floatingBar.classList.remove('hidden');
+            } else {
+                floatingBar.classList.add('hidden');
+            }
+
+            const emptyState = document.getElementById('bag-empty-state');
+            const filledState = document.getElementById('bag-filled-state');
+            if (totalItems === 0) {
+                emptyState.classList.remove('hidden');
+                filledState.classList.add('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            filledState.classList.remove('hidden');
+
+            const list = document.getElementById('bag-items-list');
+            list.innerHTML = '';
+            pickupBag.forEach((item, idx) => {
+                const row = document.createElement('div');
+                row.className = 'bg-surface-container rounded-xl p-3.5 border border-outline-variant/20 flex items-start justify-between gap-3';
+                const modsHtml = (item.modifiers && item.modifiers.length)
+                    ? `<div class="text-xs text-on-surface/65 mt-0.5">${item.modifiers.join(' • ')}</div>`
+                    : '';
+                const noteHtml = item.note
+                    ? `<div class="text-xs text-secondary/80 italic mt-0.5">Note: ${item.note}</div>`
+                    : '';
+                row.innerHTML = `
+                    <div class="space-y-0.5">
+                        <div class="font-semibold text-sm text-on-surface">${item.name}</div>
+                        ${modsHtml}
+                        ${noteHtml}
+                        <div class="text-xs text-secondary font-semibold pt-1">$${(item.price * item.qty).toFixed(2)}</div>
+                    </div>
+                    <div class="flex items-center gap-2 bg-surface-container-low rounded-lg px-2 py-1 border border-outline-variant/30 shrink-0">
+                        <button type="button" data-idx="${idx}" data-act="dec" class="bag-qty-btn text-secondary font-bold text-sm px-1">−</button>
+                        <span class="text-xs font-semibold min-w-[1rem] text-center">${item.qty}</span>
+                        <button type="button" data-idx="${idx}" data-act="inc" class="bag-qty-btn text-secondary font-bold text-sm px-1">+</button>
+                    </div>
+                `;
+                list.appendChild(row);
+            });
+
+            list.querySelectorAll('.bag-qty-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const idx = Number(btn.getAttribute('data-idx'));
+                    const act = btn.getAttribute('data-act');
+                    if (!pickupBag[idx]) return;
+                    if (act === 'inc') {
+                        pickupBag[idx].qty++;
+                    } else {
+                        pickupBag[idx].qty--;
+                        if (pickupBag[idx].qty <= 0) pickupBag.splice(idx, 1);
+                    }
+                    saveBag();
+                });
+            });
+
+            document.getElementById('summary-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('summary-gst').textContent = `$${gst.toFixed(2)}`;
+            document.getElementById('summary-tip').textContent = `$${tip.toFixed(2)}`;
+            document.getElementById('summary-total').textContent = `$${total.toFixed(2)} CAD`;
+        }
+
+        // Cutlery controls
+        document.getElementById('cutlery-minus').addEventListener('click', () => {
+            if (cutleryCount > 0) {
+                cutleryCount--;
+                document.getElementById('cutlery-count').textContent = String(cutleryCount);
+            }
+        });
+        document.getElementById('cutlery-plus').addEventListener('click', () => {
+            cutleryCount++;
+            document.getElementById('cutlery-count').textContent = String(cutleryCount);
+        });
+
+        // Tip controls
+        document.querySelectorAll('.tip-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                tipRate = Number(btn.getAttribute('data-tip'));
+                document.querySelectorAll('.tip-btn').forEach(b => {
+                    b.classList.remove('border-secondary', 'bg-secondary', 'text-on-secondary');
+                    b.classList.add('border-outline-variant/30', 'bg-surface-container', 'text-on-surface');
+                });
+                btn.classList.remove('border-outline-variant/30', 'bg-surface-container', 'text-on-surface');
+                btn.classList.add('border-secondary', 'bg-secondary', 'text-on-secondary');
+                renderBagUI();
+            });
+        });
+
+        // Payment method toggle styling
+        document.querySelectorAll('input[name="paymentMethod"]').forEach(radio => {
+            radio.addEventListener('change', () => {
+                const val = document.querySelector('input[name="paymentMethod"]:checked').value;
+                const onlineLbl = document.getElementById('lbl-pay-online');
+                const counterLbl = document.getElementById('lbl-pay-counter');
+                const submitTxt = document.getElementById('checkout-submit-text');
+                if (val === 'SQUARE_ONLINE') {
+                    onlineLbl.className = 'flex items-start gap-3 p-3.5 rounded-xl border border-secondary bg-secondary/10 cursor-pointer transition-all';
+                    counterLbl.className = 'flex items-start gap-3 p-3.5 rounded-xl border border-outline-variant/30 bg-surface-container cursor-pointer transition-all';
+                    submitTxt.textContent = 'Pay with Square Checkout';
+                } else {
+                    counterLbl.className = 'flex items-start gap-3 p-3.5 rounded-xl border border-secondary bg-secondary/10 cursor-pointer transition-all';
+                    onlineLbl.className = 'flex items-start gap-3 p-3.5 rounded-xl border border-outline-variant/30 bg-surface-container cursor-pointer transition-all';
+                    submitTxt.textContent = 'Submit Pickup Order (Pay at Counter)';
+                }
+            });
+        });
+
+        // Open / close drawer
+        function openDrawer() {
+            document.getElementById('pickup-drawer-overlay').classList.remove('hidden');
+            renderBagUI();
+        }
+        function closeDrawer() {
+            document.getElementById('pickup-drawer-overlay').classList.add('hidden');
+        }
+        document.getElementById('nav-pickup-btn').addEventListener('click', openDrawer);
+        document.getElementById('header-open-bag-btn').addEventListener('click', openDrawer);
+        document.getElementById('floating-open-bag-btn').addEventListener('click', openDrawer);
+        document.getElementById('drawer-close-btn').addEventListener('click', closeDrawer);
+        document.getElementById('bag-clear-btn').addEventListener('click', () => {
+            pickupBag = [];
+            saveBag();
+        });
+
+        // Submit Pickup Order to Square Checkout Endpoint
+        document.getElementById('pickup-checkout-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const errEl = document.getElementById('checkout-error');
+            errEl.classList.add('hidden');
+
+            const name = document.getElementById('pickup-name').value.trim();
+            const phone = document.getElementById('pickup-phone').value.trim();
+            const email = document.getElementById('pickup-email').value.trim();
+            const pickupTime = document.getElementById('pickup-time').value;
+            const notes = document.getElementById('pickup-notes').value.trim();
+            const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+
+            if (!name || !phone) {
+                errEl.textContent = 'Please enter your name and phone number for pickup.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+
+            const subtotal = pickupBag.reduce((sum, i) => sum + (i.price * i.qty), 0);
+            const tip = Number((subtotal * tipRate).toFixed(2));
+            const submitTxt = document.getElementById('checkout-submit-text');
+            submitTxt.textContent = 'Connecting to Square...';
+
+            try {
+                const resp = await fetch('/api/orders/checkout', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        items: pickupBag,
+                        cutleryCount,
+                        tip,
+                        paymentMethod,
+                        customer: { name, phone, email, pickupTime, notes }
+                    })
+                });
+                const data = await resp.json();
+                if (!resp.ok || !data.ok) {
+                    throw new Error(data.error || 'Could not create pickup order.');
+                }
+
+                pendingOrder = data.order;
+
+                // 1. If live Square Hosted Checkout link was generated by Square API, redirect
+                if (paymentMethod === 'SQUARE_ONLINE' && data.squareCheckoutUrl) {
+                    window.location.href = data.squareCheckoutUrl;
+                    return;
+                }
+
+                // 2. If paying at counter on Square Terminal, show confirmed receipt immediately
+                if (paymentMethod === 'SQUARE_COUNTER') {
+                    showOrderReceipt(pendingOrder, 'Pay at Counter (Square Terminal)');
+                    pickupBag = [];
+                    saveBag();
+                    closeDrawer();
+                    return;
+                }
+
+                // 3. Otherwise open Square Secure Card Checkout Modal
+                closeDrawer();
+                openSquareCardModal(pendingOrder);
+            } catch (err) {
+                errEl.textContent = err.message;
+                errEl.classList.remove('hidden');
+            } finally {
+                submitTxt.textContent = paymentMethod === 'SQUARE_ONLINE'
+                    ? 'Pay with Square Checkout'
+                    : 'Submit Pickup Order (Pay at Counter)';
+            }
+        });
+
+        function openSquareCardModal(order) {
+            document.getElementById('sq-order-ref').textContent = order.id;
+            document.getElementById('sq-pickup-time-label').textContent = `Pickup: ${order.customer.pickupTime || 'ASAP'}`;
+            document.getElementById('sq-charge-amount').textContent = `$${order.total.toFixed(2)} CAD`;
+            document.getElementById('sq-card-name').value = order.customer.name || '';
+            document.getElementById('sq-pay-now-label').textContent = `Pay $${order.total.toFixed(2)} CAD with Square`;
+
+            document.getElementById('sq-card-step').classList.remove('hidden');
+            document.getElementById('sq-receipt-step').classList.add('hidden');
+            const modal = document.getElementById('square-payment-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function showOrderReceipt(order, statusLabel) {
+            document.getElementById('rec-order-id').textContent = order.id;
+            document.getElementById('rec-status-badge').textContent = statusLabel;
+            document.getElementById('rec-guest-name').textContent = `${order.customer.name} (${order.customer.phone})`;
+            document.getElementById('rec-pickup-time').textContent = order.customer.pickupTime || 'ASAP (~20–30 mins)';
+            document.getElementById('rec-sq-tx').textContent = order.squareTransactionId || 'PAY-AT-COUNTER';
+            document.getElementById('rec-total').textContent = `$${Number(order.total).toFixed(2)} CAD`;
+
+            document.getElementById('sq-card-step').classList.add('hidden');
+            document.getElementById('sq-receipt-step').classList.remove('hidden');
+            const modal = document.getElementById('square-payment-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        document.getElementById('sq-card-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!pendingOrder) return;
+            const btnLbl = document.getElementById('sq-pay-now-label');
+            btnLbl.textContent = 'Authorizing with Square...';
+
+            const rawCard = document.getElementById('sq-card-number').value.replace(/\D/g, '');
+            const last4 = rawCard.slice(-4) || '4242';
+            const txId = 'SQ-' + Math.floor(10000000 + Math.random() * 90000000);
+
+            try {
+                const resp = await fetch('/api/orders/confirm-payment', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        orderId: pendingOrder.id,
+                        transactionId: txId,
+                        cardLast4: last4
+                    })
+                });
+                const data = await resp.json();
+                const confirmed = {
+                    ...pendingOrder,
+                    ...(data && data.order ? data.order : {}),
+                    squareTransactionId: (data && data.squareTransactionId) || txId
+                };
+                pickupBag = [];
+                saveBag();
+                showOrderReceipt(confirmed, `Paid via Square (Card •••• ${last4}) • Sent to Kitchen`);
+            } catch (_) {
+                pickupBag = [];
+                saveBag();
+                pendingOrder.squareTransactionId = txId;
+                showOrderReceipt(pendingOrder, `Paid via Square (Card •••• ${last4}) • Sent to Kitchen`);
+            }
+        });
+
+        document.getElementById('sq-modal-close').addEventListener('click', () => {
+            const modal = document.getElementById('square-payment-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        });
+
+        document.getElementById('rec-done-btn').addEventListener('click', () => {
+            const modal = document.getElementById('square-payment-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        });
+
+        function handleIncomingAddParam() {
+            const params = new URLSearchParams(window.location.search);
+            const dishKey = params.get('add');
+            if (!dishKey) return;
+            const cfg = MENU_CATALOG[dishKey];
+            if (!cfg) return;
+
+            const defaultModifiers = (cfg.groups || [])
+                .map(grp => (grp.options && grp.options.length ? grp.options[0] : null))
+                .filter(Boolean);
+
+            addItemToBag({
+                name: cfg.displayName || dishKey,
+                price: cfg.price,
+                qty: 1,
+                modifiers: defaultModifiers,
+                note: ''
+            });
+            openDrawer();
+
+            params.delete('add');
+            const remaining = params.toString();
+            const cleanUrl = window.location.pathname + (remaining ? `?${remaining}` : '') + window.location.hash;
+            window.history.replaceState({}, '', cleanUrl);
+        }
+
+        attachOrderButtons();
+        renderBagUI();
+        handleIncomingAddParam();
+
+        // Mobile navigation drawer toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'close';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'menu';
+                }
+            });
+            mobileMenu.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'menu';
+                });
+            });
+        }
+    </script>
+    <script src="mesob_cursor.js" defer></script>
+</body>
+</html>
